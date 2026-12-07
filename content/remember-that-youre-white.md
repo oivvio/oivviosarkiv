@@ -9,8 +9,8 @@ Status: published
 
  
 
-[![Väddö sommaren
-1975](https://oivviosarkiv.files.wordpress.com/1999/09/familjen2-1.jpg?w=500)](https://oivviosarkiv.files.wordpress.com/1999/09/familjen2-1.jpg)
+![Väddö sommaren
+1975](/oaimages/familjen_site500.jpg)
 
 En gång sa min far såhär till mig och min syster: "Remember that you're
 white"

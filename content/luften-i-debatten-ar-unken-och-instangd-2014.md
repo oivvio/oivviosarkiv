@@ -14,5 +14,5 @@ från förrra året. Inget manuellt urval av bilder har gjorts. Koden finns
 fortfarande på
 [github](https://github.com/oivvio/luften-i-debatten-ar-unken-och-instangd).
 
-[!["Luften i debatten är unken och instängd"
-2014](https://oivviosarkiv.files.wordpress.com/2014/09/collage.jpg?w=660)](https://oivviosarkiv.files.wordpress.com/2014/09/collage.jpg)
+!["Luften i debatten är unken och instängd"
+2014](/wp-content/uploads/2014/09/collage.jpg)

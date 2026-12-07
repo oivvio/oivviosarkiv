@@ -5,8 +5,8 @@ Category: General
 Slug: moderaterna-mot-apartheid
 Status: published
 
-[![Ulf Adelsohn i Aftonbladet
-850813](http://oivviosarkiv.files.wordpress.com/2011/10/ab85.png?w=300)](http://oivviosarkiv.files.wordpress.com/2011/10/ab85.png)
+![Ulf Adelsohn i Aftonbladet
+850813](/wp-content/uploads/2011/10/ab85.png)
 
 Några pressröster har slagit ner på historieförfalskningen som
 Moderaterna bjuder på i ett nytt "idéprogram". Framförallt stör man sig

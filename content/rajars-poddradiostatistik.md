@@ -9,7 +9,7 @@ Status: published
 heter företaget som gör lyssnarundersökningar för radio i
 Storbritannien. För ett tag sedan släppte de en [specialrapport om
 radiolyssnade över
-nätet](http://www.rajar.co.uk/docs/news/2008_01_rajar_podcasting_listening_release.pdf).
+nätet](https://web.archive.org/web/20081121103106/http://www.rajar.co.uk/docs/news/2008_01_rajar_podcasting_listening_release.pdf).
 Intressant läsning för alla poddradiomissionärer.
 
 En genomsnittlig vecka lyssnar drygt 8 miljoner britter, cirka 16% av

@@ -5,7 +5,7 @@ Category: radio
 Slug: rasism-efter-flodvgen
 Status: published
 
-*(Ljudfilen finns tyvärr inte längre kvar.)*
+<audio controls preload="none" src="/audio/thailand.mp3"></audio>
 
  
 
