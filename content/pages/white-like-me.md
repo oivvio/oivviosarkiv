@@ -8,7 +8,7 @@ Status: published
 
 
 _White like me_  är min samlingsbok
-som kom ut i maj 2007 på <a href= "http://www.dangerbay.se/">Danger Bay Press</a>. Boken är slut på förlaget och det finns inga planer på att trycka en ny upplaga, men det går bra att <a href= "/pdfs/whitelikeme.pdf"> ladda ner en PDF-version</a>.
+som kom ut i maj 2007 på <a href= "https://web.archive.org/web/20070609214143/http://www.dangerbay.se/">Danger Bay Press</a>. Boken är slut på förlaget och det finns inga planer på att trycka en ny upplaga, men det går bra att <a href= "/pdfs/whitelikeme.pdf"> ladda ner en PDF-version</a>.
 
 <a href= "/pdfs/whitelikeme.pdf"> <img src="/images/09-1_oivvio.jpg" alt="Omslaget till White like me av Oivvio Polite" style="width: 100%" > </a> 
 
@@ -36,28 +36,28 @@ Intervju i SRs Studio Ett, måndag 11 juni 2007
       
 **Recensioner och omnämnanden**
 
-<a href= "http://www.aftonbladet.se/vss/kultur/story/0,2789,1095527,00.html"> Aftonbladet</a>,
-<a href= "http://www.arbetaren.se/articles/kultur20070611-2">Arbetaren</a>,
-<a href="http://www.city.se/Nyheter/1.726129">City</a>,
-<a href="http://www.expressen.se/kultur/1.734583">Expressen</a>,<br>
+<a href= "https://web.archive.org/web/20070618012239/http://www.aftonbladet.se/vss/kultur/story/0,2789,1095527,00.html"> Aftonbladet</a>,
+<a href= "https://web.archive.org/web/20070620180328/http://www.arbetaren.se/articles/kultur20070611-2">Arbetaren</a>,
+<a href="https://web.archive.org/web/20070621214628/http://www.city.se/Nyheter/1.726129">City</a>,
+<a href="https://web.archive.org/web/20070628232835/http://www.expressen.se/kultur/1.734583">Expressen</a>,<br>
 
-<a href= "http://www.tidningenkulturen.se/content/view/1647/52/">Tidningen Kulturen</a>,
-<a href= "http://hd.se/kultur/boken/2007/07/11/vi-aer-alla-rasister/">HD</a>,
-<a href= "http://www.kvp.se/nyheter/1.754951/ar-du-och-jag-ocksa-rasister">KvP</a>,
-<a href= "http://www.folkbladet.nu/2007/09/27/en-skarp-analys-av-rasismen/"> Västerbottens Folkblad</a>,
-<a href= "http://etc.se/artikel/15704/alla-svenskar-aer-rasister">Dagens ETC</a>,
-<a href= "http://www.dalarnastidningar.se/noje/article234883.ece">Dalarnas Tidningar</a>,
-<a href= "http://www2.amnesty.se/ap.nsf/483ac524c39fe7a6c12568f200391731/f577df2602e57c34c125735c005313da?OpenDocument"> AmnestyPress</a>,
-<a href= "http://www.clarte.nu/index.php?option=com_content&amp;task=view&amp;id=6210&amp;Itemid=26"> Clarté</a>.
+<a href= "https://web.archive.org/web/20070627171403/http://www.tidningenkulturen.se/content/view/1647/52/">Tidningen Kulturen</a>,
+<a href= "https://web.archive.org/web/20070911060254/http://hd.se/kultur/boken/2007/07/11/vi-aer-alla-rasister/">HD</a>,
+KvP,
+Västerbottens Folkblad,
+<a href= "https://web.archive.org/web/20071219234206/http://etc.se/artikel/15704/alla-svenskar-aer-rasister">Dagens ETC</a>,
+<a href= "https://web.archive.org/web/20071005011732/http://www.dalarnastidningar.se/noje/article234883.ece">Dalarnas Tidningar</a>,
+<a href= "https://web.archive.org/web/20071107045545/http://www2.amnesty.se/ap.nsf/483ac524c39fe7a6c12568f200391731/f577df2602e57c34c125735c005313da?OpenDocument"> AmnestyPress</a>,
+<a href= "https://web.archive.org/web/20090201030326/http://www.clarte.nu/index.php?option=com_content&amp;task=view&amp;id=6210&amp;Itemid=26"> Clarté</a>.
 
 
-<a href= "http://www.dn.se/DNet/jsp/polopoly.jsp?d=2798&amp;a=667654">Diana Orving</a> i en intervju i På Stan,
-<a href= "http://story.webcore.se/page/355/356/670?pw=1">Anneli Jordahl</a> i en intervju i Dagens Story,
+<a href= "https://web.archive.org/web/20070714041647/http://www.dn.se/DNet/jsp/polopoly.jsp?d=2798&amp;a=667654">Diana Orving</a> i en intervju i På Stan,
+Anneli Jordahl i en intervju i Dagens Story,
 
 
  **Bloggar**
 
-<a href= "http://www.dn.se/DNet/jsp/polopoly.jsp?d=2673&amp;PERMALINK=659949"> Märta Myrstener</a>,
-<a href= "http://syrran.wordpress.com/2007/06/13/utmaning-sommarlasning/"> Syrran</a>,
-<a href= "http://gustafssonisaffle.wordpress.com/2007/06/27/den-rasism-vi-alla-bar-pa/"> Gustafsson i Säffle</a>.
+<a href= "https://web.archive.org/web/20070701140852/http://www.dn.se/DNet/jsp/polopoly.jsp?d=2673&amp;PERMALINK=659949"> Märta Myrstener</a>,
+<a href= "https://web.archive.org/web/20070620091855/http://syrran.wordpress.com/2007/06/13/utmaning-sommarlasning/"> Syrran</a>,
+<a href= "https://web.archive.org/web/20070629191537/http://gustafssonisaffle.wordpress.com/2007/06/27/den-rasism-vi-alla-bar-pa/"> Gustafsson i Säffle</a>.
     
