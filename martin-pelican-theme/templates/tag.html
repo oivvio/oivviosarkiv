@@ -1,8 +1,9 @@
 {% extends "index.html" %}
-
+{% block title %}Taggat: {{ tag }} – {{ SITENAME }}{% if articles_page.number > 1 %}, sida {{ articles_page.number }}{% endif %}{% endblock %}
+{% block canonical %}{{ SITEURL }}/{{ articles_page.url }}{% endblock %}
+{% block robots %}<meta name="robots" content="noindex, follow">{% endblock %}
 {% block header %}
         <hgroup>
-          <h1>Articles tagged</h1>
-          <h2 class="tagline">{{tag}}</h2>
+          <h1>Taggat: {{ tag }}</h1>
         </hgroup>
 {% endblock %}

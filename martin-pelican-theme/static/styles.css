@@ -220,7 +220,7 @@ address{
     font-style: normal;
 }
 
-.post-info abbr, address, .article-footer abbr, address{
+.post-info abbr, .post-info time, address, .article-footer abbr, .article-footer time{
     color: #fff;
     background-color: #2196F3;
     padding: 0.2em;
@@ -271,6 +271,14 @@ footer {
 }
 footer address{
     display: inline;
+}
+.site-footer{
+    font-size: small;
+    margin-top: 3em;
+}
+.intro{
+    font-size: 1.1em;
+    margin-bottom: 2em;
 }
 
 div#content > h1:first-child { display: none; }

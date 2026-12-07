@@ -1,13 +1,3 @@
-{% extends "base.html" %}
-{% block content %}
-<section>
-<h1>Archives for {{ period | reverse | join(' ') }}</h1>
-
-<dl>
-{% for article in dates %}
-    <dt>{{ article.locale_date }}</dt>
-    <dd><a href="{{ SITEURL }}/{{ article.url }}">{{ article.title }}</a></dd>
-{% endfor %}
-</dl>
-</section>
-{% endblock %}
+{% extends "archives.html" %}
+{% block title %}Texter {{ period | reverse | join(' ') }} – {{ AUTHOR }} | {{ SITENAME }}{% endblock %}
+{% block robots %}<meta name="robots" content="noindex, follow">{% endblock %}

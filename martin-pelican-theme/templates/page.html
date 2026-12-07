@@ -1,5 +1,23 @@
 {% extends "base.html" %}
-{% block title %}{{ page.title }}{%endblock%}
+{% block title %}{{ (page.html_title or (page.title|striptags ~ ' – ' ~ SITENAME))|e }}{% endblock %}
+{% block og_title %}{{ page.title|striptags|e }}{% endblock %}
+{% block description %}{{ (page.description or page.summary|striptags)|truncate(160, False, '…', 0)|e }}{% endblock %}
+{% block canonical %}{{ SITEURL }}/{{ page.url }}{% endblock %}
+{% block jsonld %}
+{% if page.slug == 'white-like-me' %}
+    <script type="application/ld+json">{{ {
+        "@context": "https://schema.org",
+        "@type": "Book",
+        "name": "White like me: utvalda texter om rasism 1992–2007",
+        "author": {"@type": "Person", "@id": SITEURL ~ "/#person", "name": AUTHOR, "url": SITEURL ~ "/"},
+        "publisher": {"@type": "Organization", "name": "Danger Bay Press"},
+        "datePublished": "2007-05",
+        "inLanguage": "sv",
+        "image": SITEURL ~ "/images/09-1_oivvio.jpg",
+        "url": SITEURL ~ "/" ~ page.url,
+    }|tojson }}</script>
+{% endif %}
+{% endblock %}
 {% block content %}
 <section>
     <h1>{{ page.title }}</h1>
@@ -10,7 +28,7 @@
 
 	{% if page.modified %}
 		<p>
-		Last updated: {{ page.locale_modified }}
+		Senast uppdaterad: {{ page.locale_modified }}
 		</p>
 		{% endif %}
 </section>

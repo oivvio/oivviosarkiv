@@ -1,7 +1,10 @@
 {% extends "base.html" %}
+{% block title %}Alla texter – {{ AUTHOR }} | {{ SITENAME }}{% endblock %}
+{% block description %}Alla texter, radioinslag och intervjuer av Oivvio Polite i arkivet, från 1990-talet och framåt.{% endblock %}
+{% block canonical %}{{ SITEURL }}/archives.html{% endblock %}
 {% block content %}
 <section>
-<h1>Archives for {{ SITENAME }}</h1>
+<h1>Alla texter</h1>
 
 <dl>
 {% for article in dates %}

@@ -1,24 +1,43 @@
 {% extends "base.html" %}
+{% set is_home = page_name == 'index' %}
+{% block title %}{% if is_home and articles_page.number == 1 %}{{ AUTHOR }} – texter och intervjuer | {{ SITENAME }}{% elif is_home %}{{ AUTHOR }} – texter, sida {{ articles_page.number }} | {{ SITENAME }}{% else %}{{ SITENAME }}{% endif %}{% endblock %}
+{% block description %}{{ SITE_DESCRIPTION|e }}{% if articles_page and articles_page.number > 1 %} Sida {{ articles_page.number }}.{% endif %}{% endblock %}
+{% block canonical %}{{ SITEURL }}/{% if articles_page and articles_page.number > 1 %}{{ articles_page.url }}{% endif %}{% endblock %}
 {% block header %}
         <hgroup>
-          <h1>{{SITENAME}}</h1>
-          <h2 class="tagline">{{TAGLINE}}</h2>
+          <h1>{{ AUTHOR }}</h1>
+          <h2 class="tagline">{{ SITENAME }}</h2>
         </hgroup>
 {% endblock %}
 
 {% block content %}
 <section id="content">
+{% if is_home and articles_page.number == 1 %}
+<div class="intro">
+<p>Jag heter Oivvio Polite och är född i Stockholm 1972. Mellan 1996 och
+ungefär 2010 arbetade jag som frilansande skribent, mest för kultursidorna
+i Expressen och Dagens Nyheter och för Sveriges Radio. Sedan dess arbetar jag
+som programmerare.</p>
+<p>Här finns mina texter, radioinslag och intervjuer – bland annat med
+<a href="{{ SITEURL }}/2014/01/09/an-interview-with-amiri-baraka/">Amiri Baraka</a>,
+<a href="{{ SITEURL }}/2007/04/18/an-interview-with-richard-dyer/">Richard Dyer</a> och
+<a href="{{ SITEURL }}/2016/03/08/moki-cherry/">Moki Cherry</a> – och min bok
+<a href="{{ SITEURL }}/pages/white-like-me.html"><em>White like me</em></a>.
+<a href="{{ SITEURL }}/archives.html">Alla texter</a> ·
+<a href="{{ SITEURL }}/pages/om-arkivet.html">Mer om mig och arkivet</a>.</p>
+</div>
+{% endif %}
 <ul id="post-list">
 {% for article in articles_page.object_list %}
         <li><article class="hentry">
-            <header class="article-list"> <h2 class="entry-title"><a href="{{ SITEURL }}/{{ article.url }}" rel="bookmark" title="link to {{ article.title|striptags }}">{{ article.title }}</a></h2>
+            <header class="article-list"> <h2 class="entry-title"><a href="{{ SITEURL }}/{{ article.url }}" rel="bookmark">{{ article.title }}</a></h2>
                 <footer class="post-info">
-                    <address class="vcard author">By
+                    <address class="vcard author">Av
                     {% for author in article.authors %}
-                        <a class="url fn" href="{{ SITEURL }}/{{ author.url }}">{{ author }}</a>
+                        <a class="url fn" href="{{ SITEURL }}/pages/om-arkivet.html">{{ author }}</a>
                     {% endfor %}
                     </address>
-                    <abbr class="published" title="{{ article.date.isoformat() }}"> {{ article.date.strftime(" on %d.%m.%Y") }} </abbr>
+                    <time class="published" datetime="{{ article.date.isoformat() }}">{{ article.locale_date }}</time>
                 </footer><!-- /.post-info -->
 	    </header>
                 <div class="entry-content"> {{ article.summary }} </div><!-- /.entry-content -->

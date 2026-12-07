@@ -1,38 +1,44 @@
 {% extends "base.html" %}
+{% block title %}{{ (article.html_title or (article.title|striptags ~ ' – ' ~ AUTHOR))|e }}{% endblock %}
+{% block og_title %}{{ article.title|striptags|e }}{% endblock %}
+{% block description %}{{ (article.description or article.summary|striptags)|truncate(160, False, '…', 0)|e }}{% endblock %}
+{% block canonical %}{{ SITEURL }}/{{ article.url }}{% endblock %}
+{% block og_type %}article{% endblock %}
+{% block jsonld %}
+    <script type="application/ld+json">{{ {
+        "@context": "https://schema.org",
+        "@type": "Article",
+        "headline": article.title|striptags,
+        "datePublished": article.date.isoformat(),
+        "inLanguage": DEFAULT_LANG,
+        "url": SITEURL ~ "/" ~ article.url,
+        "mainEntityOfPage": SITEURL ~ "/" ~ article.url,
+        "author": {"@type": "Person", "@id": SITEURL ~ "/#person", "name": AUTHOR, "url": SITEURL ~ "/"},
+        "isPartOf": {"@id": SITEURL ~ "/#website"},
+    }|tojson }}</script>
+{% endblock %}
 {% block header %}
         <hgroup>
           <h1>{{article.title}}</h1>
   <footer class="article-footer">
     {% if article.authors %}
     <address class="vcard author">
-      By {% for author in article.authors %}
-          <a class="url fn" href="{{ SITEURL }}/{{ author.url }}">{{ author }}</a>
+      Av {% for author in article.authors %}
+          <a class="url fn" href="{{ SITEURL }}/pages/om-arkivet.html">{{ author }}</a>
         {% endfor %}
     </address>
     {% endif %}
-    <abbr class="published" title="{{ article.date.isoformat() }}">
-      {{ article.date.strftime(" on %d.%m.%Y") }}
-    </abbr>
+    <time class="published" datetime="{{ article.date.isoformat() }}">
+      {{ article.locale_date }}
+    </time>
 	{% if article.modified %}
-    <abbr class="modified" title="{{ article.modified.isoformat() }}">
+    <time class="modified" datetime="{{ article.modified.isoformat() }}">
       {{ article.locale_modified }}
-    </abbr>
+    </time>
 	{% endif %}
   </footer><!-- /.post-info -->
         </hgroup>
   {{ super() }}
-  {% for keyword in article.keywords %}
-    <meta name="keywords" contents="{{keyword}}" />
-  {% endfor %}
-
-  {% for description in article.description %}
-    <meta name="description" contents="{{description}}" />
-  {% endfor %}
-
-  {% for tag in article.tags %}
-    <meta name="tags" contents="{{tag}}" />
-  {% endfor %}
-
 {% endblock %}
 
 {% block content %}

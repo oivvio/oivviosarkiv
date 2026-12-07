@@ -1,0 +1,12 @@
+{% extends "base.html" %}
+{% block title %}Sidan hittades inte – {{ SITENAME }}{% endblock %}
+{% block canonical %}{{ SITEURL }}/404.html{% endblock %}
+{% block robots %}<meta name="robots" content="noindex">{% endblock %}
+{% block content %}
+<section>
+<h1>Sidan hittades inte</h1>
+<p>Sidan du letar efter finns inte här, eller har flyttat. Prova
+<a href="{{ SITEURL }}/archives.html">listan över alla texter</a> eller gå till
+<a href="{{ SITEURL }}/">startsidan</a>.</p>
+</section>
+{% endblock %}
