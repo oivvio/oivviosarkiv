@@ -1,6 +1,6 @@
 Title: Månglar mångfald
 Date: 1997-04-29 11:23
-Author: oivvio polite
+Author: Oivvio Polite
 Category: General
 Slug: mnglar-mngfald
 Status: published

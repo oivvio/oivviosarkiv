@@ -1,6 +1,6 @@
 Title: Backlash
 Date: 2004-06-08 09:16
-Author: oivvio polite
+Author: Oivvio Polite
 Category: General
 Slug: backlash
 Status: published

@@ -1,6 +1,6 @@
 Title: VDN-invandrare? 
 Date: 1999-01-18 12:42
-Author: oivvio polite
+Author: Oivvio Polite
 Category: General
 Slug: vdn-invandrare
 Status: published

@@ -1,6 +1,6 @@
 Title: Inte långt mellan ruskigt likt och kusligt
 Date: 2004-08-12 22:33
-Author: oivvio polite
+Author: Oivvio Polite
 Category: General
 Slug: inte-lngt-mellan-ruskigt-likt-och-kusligt
 Status: published

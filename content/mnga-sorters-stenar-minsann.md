@@ -1,6 +1,6 @@
 Title: Många sorters stenar, minsann!
 Date: 2004-01-13 17:41
-Author: oivvio polite
+Author: Oivvio Polite
 Category: General
 Slug: mnga-sorters-stenar-minsann
 Status: published

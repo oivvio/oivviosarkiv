@@ -1,6 +1,6 @@
 Title: Pang för pengarna
 Date: 1999-03-27 12:49
-Author: oivvio polite
+Author: Oivvio Polite
 Category: General
 Slug: pang-fr-pengarna
 Status: published

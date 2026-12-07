@@ -1,6 +1,6 @@
 Title: White like me - boken.
 Date: 2007-06-04 20:30
-Author: oivvio polite
+Author: Oivvio Polite
 Category: General
 Slug: white-like-me-boken
 Status: published

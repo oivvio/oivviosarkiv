@@ -1,6 +1,6 @@
 Title: Vi, sa svenskheten
 Date: 1997-05-07 11:25
-Author: oivvio polite
+Author: Oivvio Polite
 Category: General
 Slug: vi-sa-svenskheten
 Status: published

@@ -1,6 +1,6 @@
 Title: "Det är som om man slåss för att få vara en förlorare."
 Date: 1998-09-01 15:20
-Author: oivvio polite
+Author: Oivvio Polite
 Category: General
 Slug: det-r-som-om-man-slss-fr-att-f-vara-en-frlorare
 Status: published

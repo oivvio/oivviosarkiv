@@ -1,6 +1,6 @@
 Title: Nietzsche/Cady
 Date: 2004-10-05 13:59
-Author: oivvio polite
+Author: Oivvio Polite
 Category: radio
 Slug: nietzschecady
 Status: published

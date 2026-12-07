@@ -1,9 +1,9 @@
 Title: podd test
 Date: 1997-06-13 02:17
-Author: oivvio polite
+Author: Oivvio Polite
 Category: test
 Slug: podd-test
-Status: published
+Status: draft
 
 podd test
 

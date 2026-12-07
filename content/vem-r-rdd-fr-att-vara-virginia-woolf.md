@@ -1,6 +1,6 @@
 Title: Vem är rädd för att vara Virginia Woolf?
 Date: 2004-04-13 17:50
-Author: oivvio polite
+Author: Oivvio Polite
 Category: General
 Slug: vem-r-rdd-fr-att-vara-virginia-woolf
 Status: published

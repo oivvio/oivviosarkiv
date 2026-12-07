@@ -1,6 +1,6 @@
 Title: Skaffa barn - bli tråkig
 Date: 2003-05-28 17:28
-Author: oivvio polite
+Author: Oivvio Polite
 Category: General
 Slug: skaffa-barn-bli-trkig
 Status: published

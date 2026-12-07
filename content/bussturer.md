@@ -1,6 +1,6 @@
 Title: Bussturer.
 Date: 1996-03-24 08:01
-Author: oivvio polite
+Author: Oivvio Polite
 Category: General
 Slug: bussturer
 Status: published

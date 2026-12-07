@@ -1,6 +1,6 @@
 Title: skyndar allt långsammare
 Date: 1998-02-19 23:38
-Author: oivvio polite
+Author: Oivvio Polite
 Category: General
 Slug: skyndar-allt-lngsammare
 Status: published

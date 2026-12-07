@@ -1,7 +1,6 @@
-Title: 
-Ve, ve, ve, tråkigt se!
+Title: Ve, ve, ve, tråkigt se!
 Date: 1999-03-26 12:48
-Author: oivvio polite
+Author: Oivvio Polite
 Category: General
 Slug: ve-ve-ve-trkigt-se
 Status: published

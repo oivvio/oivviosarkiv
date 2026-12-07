@@ -1,6 +1,6 @@
 Title: Myllrande rollspel mitt i skogen.
 Date: 1992-09-06 00:00
-Author: oivvio polite
+Author: Oivvio Polite
 Category: General
 Slug: myllrande-rollspel-mitt-i-skogen
 Status: published

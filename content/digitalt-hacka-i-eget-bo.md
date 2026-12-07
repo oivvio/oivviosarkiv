@@ -1,6 +1,6 @@
 Title: DIGITALT: Hacka i eget bo.
 Date: 1997-01-08 21:31
-Author: oivvio polite
+Author: Oivvio Polite
 Category: General
 Slug: digitalt-hacka-i-eget-bo
 Status: published

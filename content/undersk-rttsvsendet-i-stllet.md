@@ -1,6 +1,6 @@
 Title: Undersök rättsväsendet i stället. 
 Date: 2004-07-06 22:30
-Author: oivvio polite
+Author: Oivvio Polite
 Category: General
 Slug: undersk-rttsvsendet-i-stllet
 Status: published

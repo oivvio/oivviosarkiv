@@ -1,6 +1,6 @@
 Title: Microsoft och andra mjukdjur
 Date: 1997-06-16 11:43
-Author: oivvio polite
+Author: Oivvio Polite
 Category: General
 Slug: microsoft-och-andra-mjukdjur
 Status: published

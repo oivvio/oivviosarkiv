@@ -1,6 +1,6 @@
 Title: Möt en mensch
 Date: 1998-07-06 00:09
-Author: oivvio polite
+Author: Oivvio Polite
 Category: General
 Slug: mt-en-mensch
 Status: published

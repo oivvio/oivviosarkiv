@@ -1,6 +1,6 @@
 Title: Suggestivt
 Date: 1996-06-29 21:17
-Author: oivvio polite
+Author: Oivvio Polite
 Category: General
 Slug: suggestivt
 Status: published

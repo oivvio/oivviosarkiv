@@ -1,6 +1,6 @@
 Title: Korrespondenser. Flugan som inte somnade. 
 Date: 1997-07-25 12:18
-Author: oivvio polite
+Author: Oivvio Polite
 Category: General
 Slug: korrespondenser-flugan-som-inte-somnade
 Status: published

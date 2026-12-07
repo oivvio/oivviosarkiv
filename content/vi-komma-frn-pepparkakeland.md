@@ -1,6 +1,6 @@
 Title: Vi komma från pepparkakeland.
 Date: 1996-08-15 21:20
-Author: oivvio polite
+Author: Oivvio Polite
 Category: General
 Slug: vi-komma-frn-pepparkakeland
 Status: published

@@ -1,6 +1,6 @@
 Title: CD-betyg
 Date: 1997-05-05 11:24
-Author: oivvio polite
+Author: Oivvio Polite
 Category: General
 Slug: cd-betyg
 Status: published

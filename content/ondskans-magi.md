@@ -1,6 +1,6 @@
 Title: Ondskans magi
 Date: 1998-11-14 00:26
-Author: oivvio polite
+Author: Oivvio Polite
 Category: General
 Slug: ondskans-magi
 Status: published

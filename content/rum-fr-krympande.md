@@ -1,6 +1,6 @@
 Title: Rum för krympande
 Date: 1997-07-07 11:46
-Author: oivvio polite
+Author: Oivvio Polite
 Category: General
 Slug: rum-fr-krympande
 Status: published

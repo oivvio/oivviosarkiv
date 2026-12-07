@@ -1,6 +1,6 @@
 Title: Så funkar arkivet.
 Date: 1970-01-01 00:00
-Author: oivvio polite
+Author: Oivvio Polite
 Category: General
 Slug: s-funkar-arkivet
 Status: draft

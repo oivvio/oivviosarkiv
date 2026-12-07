@@ -1,6 +1,6 @@
 Title: Black masculinity redefined
 Date: 2007-09-08 21:44
-Author: oivvio polite
+Author: Oivvio Polite
 Category: General
 Slug: black-masculinity-redefined
 Status: published

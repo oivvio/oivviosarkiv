@@ -1,6 +1,6 @@
 Title: Cellsamheter
 Date: 1999-07-15 13:08
-Author: oivvio polite
+Author: Oivvio Polite
 Category: General
 Slug: cellsamheter
 Status: published

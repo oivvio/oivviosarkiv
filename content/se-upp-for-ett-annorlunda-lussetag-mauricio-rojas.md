@@ -1,6 +1,6 @@
 Title: Se upp för ett annorlunda lussetåg, Mauricio Rojas.
 Date: 2005-12-13 22:10
-Author: oivvio polite
+Author: Oivvio Polite
 Category: General
 Slug: se-upp-for-ett-annorlunda-lussetag-mauricio-rojas
 Status: published

@@ -1,6 +1,6 @@
 Title: Tillväxt för poddradiogooglande
 Date: 2007-09-04 20:14
-Author: oivvio polite
+Author: Oivvio Polite
 Category: poddradio
 Slug: tillvaxt-for-poddradiogooglande
 Status: published
@@ -12,4 +12,4 @@ Trends-graf. Inte lika nedslående som Alexa-grafen.
 
 Men som alltid beror det på vad man jämför med. :)
 
-[![youtube\_google.png](http://oivviosarkiv.files.wordpress.com/2007/09/youtube_google.png)](http://oivviosarkiv.polite.se/arkiv/tillvaxt-for-poddradiogooglande/youtube_googlepng/ "youtube_google.png")
+[![youtube\_google.png](http://oivviosarkiv.files.wordpress.com/2007/09/youtube_google.png)](http://oivviosarkiv.files.wordpress.com/2007/09/youtube_google.png "youtube_google.png")

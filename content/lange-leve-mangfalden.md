@@ -1,6 +1,6 @@
 Title: Läng leve mångfalden!
 Date: 2008-10-10 08:00
-Author: oivvio polite
+Author: Oivvio Polite
 Category: General
 Slug: lange-leve-mangfalden
 Status: published

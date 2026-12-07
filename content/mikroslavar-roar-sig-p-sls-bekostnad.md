@@ -1,6 +1,6 @@
 Title: Mikroslavar roar sig på SL:s bekostnad
 Date: 2004-09-18 14:19
-Author: oivvio polite
+Author: Oivvio Polite
 Category: General
 Slug: mikroslavar-roar-sig-p-sls-bekostnad
 Status: published

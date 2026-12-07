@@ -1,6 +1,6 @@
 Title: Titthål för nyfikna svennar?
 Date: 2003-10-14 17:36
-Author: oivvio polite
+Author: Oivvio Polite
 Category: General
 Slug: titthl-fr-nyfikna-svennar
 Status: published

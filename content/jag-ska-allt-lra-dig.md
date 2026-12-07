@@ -1,6 +1,6 @@
 Title: Jag ska allt lära dig... 
 Date: 1997-10-07 12:26
-Author: oivvio polite
+Author: Oivvio Polite
 Category: General
 Slug: jag-ska-allt-lra-dig
 Status: published

@@ -1,6 +1,6 @@
 Title: Om alla säger att vi är skit...
 Date: 1996-04-28 18:16
-Author: oivvio polite
+Author: Oivvio Polite
 Category: General
 Slug: om-alla-sger-att-vi-r-skit
 Status: published

@@ -1,6 +1,6 @@
 Title: Klippbok
 Date: 1997-08-21 12:19
-Author: oivvio polite
+Author: Oivvio Polite
 Category: General
 Slug: klippbok
 Status: published

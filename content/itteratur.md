@@ -1,6 +1,6 @@
 Title: Itteratur
 Date: 1999-07-17 13:09
-Author: oivvio polite
+Author: Oivvio Polite
 Category: General
 Slug: itteratur
 Status: published

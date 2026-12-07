@@ -1,6 +1,6 @@
 Title: Ibn Khaldun.
 Date: 2004-09-07 21:38
-Author: oivvio polite
+Author: Oivvio Polite
 Category: radio
 Slug: ibn-khaldun
 Status: published

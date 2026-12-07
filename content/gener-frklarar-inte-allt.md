@@ -1,6 +1,6 @@
 Title: Gener förklarar inte allt. 
 Date: 1997-07-21 11:59
-Author: oivvio polite
+Author: Oivvio Polite
 Category: General
 Slug: gener-frklarar-inte-allt
 Status: published

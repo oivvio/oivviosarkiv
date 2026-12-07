@@ -1,6 +1,6 @@
 Title: Upplagemystik
 Date: 1996-11-04 21:36
-Author: oivvio polite
+Author: Oivvio Polite
 Category: General
 Slug: upplagemystik
 Status: published

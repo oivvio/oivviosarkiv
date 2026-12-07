@@ -1,6 +1,6 @@
 Title: Digitalt.
 Date: 1997-12-21 12:33
-Author: oivvio polite
+Author: Oivvio Polite
 Category: General
 Slug: digitalt
 Status: published

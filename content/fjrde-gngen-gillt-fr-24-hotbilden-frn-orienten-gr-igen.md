@@ -1,6 +1,6 @@
 Title: Fjärde gången gillt för "24". Hotbilden från Orienten går igen
 Date: 2005-02-09 11:09
-Author: oivvio polite
+Author: Oivvio Polite
 Category: General
 Slug: fjrde-gngen-gillt-fr-24-hotbilden-frn-orienten-gr-igen
 Status: published

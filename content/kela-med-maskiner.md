@@ -1,6 +1,6 @@
 Title: Kela med maskiner. 
 Date: 2001-09-19 14:09
-Author: oivvio polite
+Author: Oivvio Polite
 Category: General
 Slug: kela-med-maskiner
 Status: published

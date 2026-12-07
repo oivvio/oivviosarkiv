@@ -1,6 +1,6 @@
 Title: Nymånadskrönika
 Date: 1998-02-01 23:35
-Author: oivvio polite
+Author: Oivvio Polite
 Category: General
 Slug: nymnadskrnika
 Status: published

@@ -1,6 +1,6 @@
 Title: Orientering
 Date: 1996-06-12 08:10
-Author: oivvio polite
+Author: Oivvio Polite
 Category: General
 Slug: orientering
 Status: draft

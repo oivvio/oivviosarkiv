@@ -1,6 +1,6 @@
 Title: FULA ORD (1)
 Date: 1996-06-05 08:07
-Author: oivvio polite
+Author: Oivvio Polite
 Category: General
 Slug: fula-ord-1
 Status: published

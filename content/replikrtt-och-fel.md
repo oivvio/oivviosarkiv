@@ -1,6 +1,6 @@
 Title: Replikrätt och fel
 Date: 1998-01-31 23:33
-Author: oivvio polite
+Author: Oivvio Polite
 Category: General
 Slug: replikrtt-och-fel
 Status: published

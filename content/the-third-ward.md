@@ -1,6 +1,6 @@
 Title: The Third Ward
 Date: 2013-08-29 18:55
-Author: oivvio polite
+Author: Oivvio Polite
 Category: Uncategorized
 Slug: the-third-ward
 Status: published

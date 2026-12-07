@@ -1,6 +1,6 @@
 Title: Framtiden är IT. Men varför så många gubbar med hatt?
 Date: 2005-06-18 13:58
-Author: oivvio polite
+Author: Oivvio Polite
 Category: General
 Slug: framtiden-r-it-men-varfr-s-mnga-gubbar-med-hatt
 Status: published

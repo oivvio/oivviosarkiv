@@ -1,6 +1,6 @@
 Title: Etnisk registrering
 Date: 2005-02-08 11:00
-Author: oivvio polite
+Author: Oivvio Polite
 Category: radio
 Slug: etnisk-registrering
 Status: published

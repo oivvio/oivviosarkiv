@@ -1,6 +1,6 @@
 Title: "Luften i debatten är unken och instängd"
 Date: 2013-09-22 21:24
-Author: oivvio polite
+Author: Oivvio Polite
 Category: Uncategorized
 Slug: luften-i-debatten-ar-unken-och-instangd
 Status: published

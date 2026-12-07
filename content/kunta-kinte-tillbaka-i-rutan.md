@@ -1,6 +1,6 @@
 Title: Kunta Kinte tillbaka i rutan
 Date: 2005-06-21 13:55
-Author: oivvio polite
+Author: Oivvio Polite
 Category: General
 Slug: kunta-kinte-tillbaka-i-rutan
 Status: published

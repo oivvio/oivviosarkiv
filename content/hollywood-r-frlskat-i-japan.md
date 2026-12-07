@@ -1,6 +1,6 @@
 Title: Hollywood är förälskat i Japan
 Date: 2004-02-06 17:43
-Author: oivvio polite
+Author: Oivvio Polite
 Category: General
 Slug: hollywood-r-frlskat-i-japan
 Status: published

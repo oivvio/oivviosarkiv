@@ -1,6 +1,6 @@
 Title: Bagdad i Belgrad
 Date: 1999-06-01 12:58
-Author: oivvio polite
+Author: Oivvio Polite
 Category: General
 Slug: bagdad-i-belgrad
 Status: published

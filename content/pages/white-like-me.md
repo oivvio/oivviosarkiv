@@ -1,6 +1,8 @@
 Title: White like me
+Html_title: White like me – en bok om rasism av Oivvio Polite
+Description: White like me: utvalda texter om rasism 1992–2007 är Oivvio Polites samlingsbok från Danger Bay Press (2007). Ladda ner hela boken som PDF.
 Date: 2007-01-25 14:57
-Author: oivvio polite
+Author: Oivvio Polite
 Slug: white-like-me
 Status: published
 
@@ -8,7 +10,7 @@ Status: published
 _White like me_  är min samlingsbok
 som kom ut i maj 2007 på <a href= "http://www.dangerbay.se/">Danger Bay Press</a>. Boken är slut på förlaget och det finns inga planer på att trycka en ny upplaga, men det går bra att <a href= "/pdfs/whitelikeme.pdf"> ladda ner en PDF-version</a>.
 
-<a href= "/pdfs/whitelikeme.pdf"> <img src="http://oivviosarkiv.files.wordpress.com/2013/11/09-1_oivvio.jpg" style="width: 100%" > </a> 
+<a href= "/pdfs/whitelikeme.pdf"> <img src="/images/09-1_oivvio.jpg" alt="Omslaget till White like me av Oivvio Polite" style="width: 100%" > </a> 
 
 **Självförhärligande baksidesblurb:**
 

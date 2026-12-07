@@ -1,6 +1,6 @@
 Title: Riksvakan
 Date: 1998-09-21 00:20
-Author: oivvio polite
+Author: Oivvio Polite
 Category: General
 Slug: riksvakan
 Status: published

@@ -1,6 +1,6 @@
 Title: Framtidens stol - en idiotimätare
 Date: 2001-09-08 14:07
-Author: oivvio polite
+Author: Oivvio Polite
 Category: General
 Slug: framtidens-stol-en-idiotimtare
 Status: published

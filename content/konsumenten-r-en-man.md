@@ -1,6 +1,6 @@
 Title: Konsumenten är en man
 Date: 2003-07-04 17:31
-Author: oivvio polite
+Author: Oivvio Polite
 Category: General
 Slug: konsumenten-r-en-man
 Status: published

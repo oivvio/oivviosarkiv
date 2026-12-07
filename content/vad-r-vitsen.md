@@ -1,6 +1,6 @@
 Title: Vad är vitsen?
 Date: 1999-02-12 12:44
-Author: oivvio polite
+Author: Oivvio Polite
 Category: General
 Slug: vad-r-vitsen
 Status: published

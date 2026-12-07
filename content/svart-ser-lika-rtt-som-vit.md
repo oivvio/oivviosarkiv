@@ -1,6 +1,6 @@
 Title: Svart ser lika rött som vit
 Date: 1998-07-23 00:14
-Author: oivvio polite
+Author: Oivvio Polite
 Category: General
 Slug: svart-ser-lika-rtt-som-vit
 Status: published

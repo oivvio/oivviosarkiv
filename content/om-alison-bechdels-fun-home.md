@@ -1,6 +1,6 @@
 Title: Om Alison Bechdels "Fun Home"
 Date: 2007-10-01 15:29
-Author: oivvio polite
+Author: Oivvio Polite
 Category: General
 Slug: om-alison-bechdels-fun-home
 Status: published

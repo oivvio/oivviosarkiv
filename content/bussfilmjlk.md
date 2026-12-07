@@ -1,6 +1,6 @@
 Title: Bussfilmjölk
 Date: 1996-12-13 20:55
-Author: oivvio polite
+Author: Oivvio Polite
 Category: General
 Slug: bussfilmjlk
 Status: published

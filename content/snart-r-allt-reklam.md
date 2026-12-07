@@ -1,6 +1,6 @@
 Title: Snart är allt reklam
 Date: 2003-04-12 17:24
-Author: oivvio polite
+Author: Oivvio Polite
 Category: General
 Slug: snart-r-allt-reklam
 Status: published

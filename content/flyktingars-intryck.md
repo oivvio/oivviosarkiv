@@ -1,6 +1,6 @@
 Title: Flyktingars intryck
 Date: 1998-07-02 00:07
-Author: oivvio polite
+Author: Oivvio Polite
 Category: General
 Slug: flyktingars-intryck
 Status: published

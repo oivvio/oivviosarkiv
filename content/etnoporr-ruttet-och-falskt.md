@@ -1,6 +1,6 @@
 Title: Etnoporr = ruttet och falskt
 Date: 2002-12-10 17:21
-Author: oivvio polite
+Author: Oivvio Polite
 Category: General
 Slug: etnoporr-ruttet-och-falskt
 Status: published

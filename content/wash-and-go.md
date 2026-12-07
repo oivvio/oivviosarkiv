@@ -1,6 +1,6 @@
 Title: Wash and go.
 Date: 1997-05-15 11:27
-Author: oivvio polite
+Author: Oivvio Polite
 Category: General
 Slug: wash-and-go
 Status: published

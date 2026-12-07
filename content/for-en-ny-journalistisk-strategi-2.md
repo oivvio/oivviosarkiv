@@ -1,6 +1,6 @@
 Title: För en ny journalistisk strategi
 Date: 2011-12-08 11:33
-Author: oivvio polite
+Author: Oivvio Polite
 Category: General
 Tags: play, replay
 Slug: for-en-ny-journalistisk-strategi-2

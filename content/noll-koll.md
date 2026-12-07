@@ -1,6 +1,6 @@
 Title: Noll koll
 Date: 1998-07-03 00:08
-Author: oivvio polite
+Author: Oivvio Polite
 Category: General
 Slug: noll-koll
 Status: published

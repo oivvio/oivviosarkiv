@@ -1,6 +1,6 @@
 Title: Vykortsprosa.
 Date: 1998-04-29 23:50
-Author: oivvio polite
+Author: Oivvio Polite
 Category: General
 Slug: vykortsprosa
 Status: published

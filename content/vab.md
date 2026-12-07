@@ -1,6 +1,6 @@
 Title: VAB
 Date: 2004-11-02 21:53
-Author: oivvio polite
+Author: Oivvio Polite
 Category: radio
 Slug: vab
 Status: published

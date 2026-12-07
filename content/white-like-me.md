@@ -1,12 +1,12 @@
 Title: White like me.
 Date: 2003-02-01 14:23
-Author: oivvio polite
+Author: Oivvio Polite
 Category: General
 Slug: white-like-me
 Status: published
 
 **Den här texten är också titelspåret på mitt
-[samlingsalbum.](http://oivviosarkiv.polite.se/white-like-me)**
+[samlingsalbum.](/pages/white-like-me.html)**
 
 Marknaden för produkter som förändrar människors hudfärg står inför en
 revolution. Den nya biologin lovar att det skall vara ofarligt och

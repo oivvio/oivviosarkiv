@@ -1,6 +1,6 @@
 Title: Framtidens tidning skrivs av alla
 Date: 2002-10-24 17:20
-Author: oivvio polite
+Author: Oivvio Polite
 Category: General
 Slug: framtidens-tidning-skrivs-av-alla
 Status: published

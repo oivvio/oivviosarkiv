@@ -1,6 +1,6 @@
 Title: Tillit till IT? 
 Date: 1997-01-31 21:41
-Author: oivvio polite
+Author: Oivvio Polite
 Category: General
 Slug: tillit-till-it
 Status: published

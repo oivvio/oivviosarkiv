@@ -1,6 +1,6 @@
 Title: Osvuret är bäst.
 Date: 1999-08-03 13:15
-Author: oivvio polite
+Author: Oivvio Polite
 Category: General
 Slug: osvuret-r-bst
 Status: published

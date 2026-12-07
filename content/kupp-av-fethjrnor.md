@@ -1,6 +1,6 @@
 Title: Kupp av fethjärnor
 Date: 1999-09-03 13:52
-Author: oivvio polite
+Author: Oivvio Polite
 Category: General
 Slug: kupp-av-fethjrnor
 Status: published

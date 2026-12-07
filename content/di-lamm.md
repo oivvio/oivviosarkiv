@@ -1,6 +1,6 @@
 Title: DI-lamm
 Date: 1997-06-12 11:35
-Author: oivvio polite
+Author: Oivvio Polite
 Category: General
 Slug: di-lamm
 Status: published

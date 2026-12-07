@@ -1,6 +1,6 @@
 Title: Urinvånarna. 
 Date: 1998-01-28 23:16
-Author: oivvio polite
+Author: Oivvio Polite
 Category: General
 Slug: urinvnarna
 Status: published

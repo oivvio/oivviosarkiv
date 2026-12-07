@@ -1,6 +1,6 @@
 Title: Hypertexten utvärderad
 Date: 2005-08-19 14:11
-Author: oivvio polite
+Author: Oivvio Polite
 Category: General
 Slug: hypertexten-utvrderad
 Status: published

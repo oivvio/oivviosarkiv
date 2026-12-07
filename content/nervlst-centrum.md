@@ -1,6 +1,6 @@
 Title: Nervlöst centrum
 Date: 1998-09-15 00:19
-Author: oivvio polite
+Author: Oivvio Polite
 Category: General
 Slug: nervlst-centrum
 Status: published

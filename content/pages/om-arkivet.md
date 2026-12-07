@@ -1,6 +1,8 @@
-Title: Om
+Title: Om Oivvio Polite
+Html_title: Om Oivvio Polite – skribent och programmerare | Oivvios arkiv
+Description: Oivvio Polite, född 1972 i Stockholm, skrev som frilans för Expressen, Dagens Nyheter och Sveriges Radio 1996–2010 och arbetar i dag som programmerare.
 Date: 2007-01-25 14:57
-Author: oivvio polite
+Author: Oivvio Polite
 Slug: om-arkivet
 Status: published
 
@@ -15,8 +17,8 @@ programmerare men nu i [egen regi](http://liberationtech.net).
 Maila mig på [**oivvio@polite.se**](mailto:oivvio@polite.se) eller ring
 mig på mobilen **0709 304030**.
 
-[oivvio.com](http://oivvio.com "Mer info om Oivvio Polite") är mitt
-visitkort på nätet.
+Du hittar mig också på [Mastodon](https://mastodon.social/@oivvio),
+[GitHub](https://github.com/oivvio) och [Medium](https://medium.com/@oivvio).
 
 #### Om arkivet
 

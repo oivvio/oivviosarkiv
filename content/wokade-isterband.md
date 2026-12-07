@@ -1,6 +1,6 @@
 Title: Wokade isterband.
 Date: 1996-10-01 21:26
-Author: oivvio polite
+Author: Oivvio Polite
 Category: General
 Slug: wokade-isterband
 Status: published

@@ -1,6 +1,6 @@
 Title: Så funkar konst
 Date: 1999-07-24 13:12
-Author: oivvio polite
+Author: Oivvio Polite
 Category: General
 Slug: s-funkar-konst
 Status: published

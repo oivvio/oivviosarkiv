@@ -1,6 +1,6 @@
 Title: Nytt forum för kritiska bloggare
 Date: 2003-05-13 17:27
-Author: oivvio polite
+Author: Oivvio Polite
 Category: General
 Slug: nytt-forum-fr-kritiska-bloggare
 Status: published

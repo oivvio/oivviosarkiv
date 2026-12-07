@@ -1,6 +1,6 @@
 Title: Tornadovarning
 Date: 1997-09-15 12:22
-Author: oivvio polite
+Author: Oivvio Polite
 Category: General
 Slug: tornadovarning
 Status: published

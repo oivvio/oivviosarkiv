@@ -1,6 +1,6 @@
 Title: Hackaren har blivit en mjukis
 Date: 2003-02-05 17:22
-Author: oivvio polite
+Author: Oivvio Polite
 Category: General
 Slug: hackaren-har-blivit-en-mjukis
 Status: published

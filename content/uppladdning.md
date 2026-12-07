@@ -1,6 +1,6 @@
 Title: Uppladdning
 Date: 1997-03-20 11:14
-Author: oivvio polite
+Author: Oivvio Polite
 Category: General
 Slug: uppladdning
 Status: published

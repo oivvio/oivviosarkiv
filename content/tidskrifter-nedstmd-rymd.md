@@ -1,6 +1,6 @@
 Title: Tidskrifter: Nedstämd rymd
 Date: 1998-04-22 23:57
-Author: oivvio polite
+Author: Oivvio Polite
 Category: General
 Slug: tidskrifter-nedstmd-rymd
 Status: published

@@ -1,6 +1,6 @@
 Title: Maskerad 2003
 Date: 2002-09-18 17:19
-Author: oivvio polite
+Author: Oivvio Polite
 Category: General
 Slug: maskerad-2003
 Status: published

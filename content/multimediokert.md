@@ -1,6 +1,6 @@
 Title: Multimediokert.
 Date: 1997-01-03 21:27
-Author: oivvio polite
+Author: Oivvio Polite
 Category: General
 Slug: multimediokert
 Status: published

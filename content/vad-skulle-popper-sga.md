@@ -1,6 +1,6 @@
 Title: Vad skulle Popper säga?
 Date: 2003-09-19 17:35
-Author: oivvio polite
+Author: Oivvio Polite
 Category: General
 Slug: vad-skulle-popper-sga
 Status: published

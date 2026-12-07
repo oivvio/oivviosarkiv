@@ -1,6 +1,6 @@
 Title: UNDER STRECKET: Salongsrevolution
 Date: 1996-12-30 21:10
-Author: oivvio polite
+Author: Oivvio Polite
 Category: General
 Slug: under-strecket-salongsrevolution
 Status: published

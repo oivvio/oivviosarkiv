@@ -1,6 +1,6 @@
 Title: Bamse och Invandrarverket
 Date: 2011-05-18 13:01
-Author: oivvio polite
+Author: Oivvio Polite
 Category: General
 Slug: bamse-och-invandrarverket
 Status: published

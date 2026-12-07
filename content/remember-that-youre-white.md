@@ -1,6 +1,6 @@
 Title: Remember that you're white
 Date: 1999-09-01 13:48
-Author: oivvio polite
+Author: Oivvio Polite
 Category: General
 Slug: remember-that-youre-white
 Status: published

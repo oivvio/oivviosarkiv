@@ -1,6 +1,6 @@
 Title: Brustna rekord
 Date: 1996-11-29 20:52
-Author: oivvio polite
+Author: Oivvio Polite
 Category: General
 Slug: brustna-rekord
 Status: published

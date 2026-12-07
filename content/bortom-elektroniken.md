@@ -1,6 +1,6 @@
 Title: Bortom elektroniken
 Date: 1996-10-07 21:28
-Author: oivvio polite
+Author: Oivvio Polite
 Category: General
 Slug: bortom-elektroniken
 Status: published

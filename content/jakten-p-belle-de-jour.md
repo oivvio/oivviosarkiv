@@ -1,6 +1,6 @@
 Title: Jakten på "Belle de jour"
 Date: 2004-02-04 17:42
-Author: oivvio polite
+Author: Oivvio Polite
 Category: General
 Slug: jakten-p-belle-de-jour
 Status: published

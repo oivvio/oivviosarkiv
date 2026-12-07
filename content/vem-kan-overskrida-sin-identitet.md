@@ -1,6 +1,6 @@
 Title: Vem kan överskrida sin identitet?
 Date: 2007-09-23 19:54
-Author: oivvio polite
+Author: Oivvio Polite
 Category: General
 Slug: vem-kan-overskrida-sin-identitet
 Status: published

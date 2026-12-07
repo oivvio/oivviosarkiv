@@ -1,6 +1,6 @@
 Title: Fråga ayatollan om hjärtefrågor
 Date: 2004-03-26 17:46
-Author: oivvio polite
+Author: Oivvio Polite
 Category: General
 Slug: frga-ayatollan-om-hjrtefrgor
 Status: published

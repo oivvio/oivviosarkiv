@@ -1,6 +1,6 @@
 Title: Bastu Paradiso
 Date: 1999-11-06 13:55
-Author: oivvio polite
+Author: Oivvio Polite
 Category: General
 Slug: bastu-paradiso
 Status: published

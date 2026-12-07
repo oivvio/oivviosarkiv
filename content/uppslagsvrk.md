@@ -1,6 +1,6 @@
 Title: Uppslagsvärk
 Date: 1997-12-20 12:31
-Author: oivvio polite
+Author: Oivvio Polite
 Category: General
 Slug: uppslagsvrk
 Status: published

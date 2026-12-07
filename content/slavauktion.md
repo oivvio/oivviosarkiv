@@ -1,6 +1,6 @@
 Title: Slavauktion
 Date: 2011-04-19 10:21
-Author: oivvio polite
+Author: Oivvio Polite
 Category: General
 Slug: slavauktion
 Status: published
@@ -8,7 +8,7 @@ Status: published
 Apropå den studentikosa
 [slavauktionen](http://www.sydsvenskan.se/lund/article1445715/Maskerad-leder-till-polisanmalan.html)
 i Lund, så här skrev jag i [DN för exakt 19 år
-sedan](http://oivviosarkiv.polite.se/arkiv/svart-i-stockholm-och-new-york/):
+sedan](/1992/05/24/svart-i-stockholm-och-new-york/):
 
 > Vid Stureplan ser jag ett gäng KTH-are på nollning. De är insmorda i
 > en svart sörja och har målat på sig stora röda munnar. De skall

@@ -1,6 +1,6 @@
 Title: Lingon och läkerol. 
 Date: 2001-07-14 14:06
-Author: oivvio polite
+Author: Oivvio Polite
 Category: General
 Slug: lingon-och-lkerol
 Status: published

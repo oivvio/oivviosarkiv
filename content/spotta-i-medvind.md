@@ -1,6 +1,6 @@
 Title: Spotta i medvind.
 Date: 1997-09-04 12:22
-Author: oivvio polite
+Author: Oivvio Polite
 Category: General
 Slug: spotta-i-medvind
 Status: published

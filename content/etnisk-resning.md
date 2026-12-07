@@ -1,6 +1,6 @@
 Title: Etnisk resning
 Date: 1996-11-28 21:39
-Author: oivvio polite
+Author: Oivvio Polite
 Category: General
 Slug: etnisk-resning
 Status: published

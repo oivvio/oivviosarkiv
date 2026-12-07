@@ -1,6 +1,6 @@
 Title: Rajars poddradiostatistik
 Date: 2008-04-07 09:07
-Author: oivvio polite
+Author: Oivvio Polite
 Category: poddradio
 Slug: rajars-poddradiostatistik
 Status: published

@@ -1,6 +1,6 @@
 Title: Båstad 3 maj 1968
 Date: 2010-06-22 11:50
-Author: oivvio polite
+Author: Oivvio Polite
 Category: General
 Slug: bastad-3-maj-1968
 Status: published

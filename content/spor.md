@@ -1,6 +1,6 @@
 Title: Såpor
 Date: 1998-12-13 00:28
-Author: oivvio polite
+Author: Oivvio Polite
 Category: General
 Slug: spor
 Status: published

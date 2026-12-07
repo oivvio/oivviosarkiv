@@ -1,6 +1,6 @@
 Title: Invandrare fortfarande "dom"
 Date: 2003-09-06 17:33
-Author: oivvio polite
+Author: Oivvio Polite
 Category: General
 Slug: invandrare-fortfarande-dom
 Status: published

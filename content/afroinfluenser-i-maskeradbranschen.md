@@ -1,6 +1,6 @@
 Title: Afroinfluenser i maskeradbranschen
 Date: 2004-08-29 14:17
-Author: oivvio polite
+Author: Oivvio Polite
 Category: General
 Slug: afroinfluenser-i-maskeradbranschen
 Status: published

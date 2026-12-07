@@ -1,6 +1,6 @@
 Title: Favorit i repris: Vanja & Farnaz.
 Date: 2008-01-17 16:00
-Author: oivvio polite
+Author: Oivvio Polite
 Category: radio
 Slug: favorit-i-repris-vanja-farnaz
 Status: published

@@ -1,6 +1,6 @@
 Title: Hur korven blir till.
 Date: 2012-11-20 11:30
-Author: oivvio polite
+Author: Oivvio Polite
 Category: Uncategorized
 Slug: hur-korven-blir-till
 Status: published

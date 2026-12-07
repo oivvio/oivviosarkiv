@@ -1,6 +1,6 @@
 Title: God jul! Slå dig ner i soffan Big Mama!
 Date: 2003-10-29 17:38
-Author: oivvio polite
+Author: Oivvio Polite
 Category: General
 Slug: god-jul-sl-dig-ner-i-soffan-big-mama
 Status: published

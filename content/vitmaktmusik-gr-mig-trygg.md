@@ -1,6 +1,6 @@
 Title: Vitmaktmusik gör mig trygg.
 Date: 1999-07-08 13:00
-Author: oivvio polite
+Author: Oivvio Polite
 Category: General
 Slug: vitmaktmusik-gr-mig-trygg
 Status: published

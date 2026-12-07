@@ -1,6 +1,6 @@
 Title: Från A till Ö.
 Date: 1997-04-24 11:21
-Author: oivvio polite
+Author: Oivvio Polite
 Category: General
 Slug: frn-a-till
 Status: published

@@ -1,6 +1,6 @@
 Title: Vit kvinna pratar svart med vita män
 Date: 2005-04-23 10:02
-Author: oivvio polite
+Author: Oivvio Polite
 Category: General
 Slug: vit-kvinna-pratar-svart-med-vita-mn
 Status: published

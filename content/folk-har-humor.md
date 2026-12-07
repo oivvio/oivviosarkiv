@@ -1,6 +1,6 @@
 Title: Folk har humor
 Date: 2010-09-26 19:30
-Author: oivvio polite
+Author: Oivvio Polite
 Category: General
 Slug: folk-har-humor
 Status: published

@@ -1,6 +1,6 @@
 Title: På USA:s bakgård.
 Date: 1997-12-05 12:30
-Author: oivvio polite
+Author: Oivvio Polite
 Category: General
 Slug: p-usas-bakgrd
 Status: published

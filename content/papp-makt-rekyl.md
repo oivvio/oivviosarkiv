@@ -1,6 +1,6 @@
 Title: Papp-makt. rekyl. 
 Date: 1999-09-27 13:53
-Author: oivvio polite
+Author: Oivvio Polite
 Category: General
 Slug: papp-makt-rekyl
 Status: published

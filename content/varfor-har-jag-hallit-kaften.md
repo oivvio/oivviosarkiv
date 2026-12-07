@@ -1,6 +1,6 @@
 Title: Varför har jag hållit käften?
 Date: 2004-12-01 09:33
-Author: oivvio polite
+Author: Oivvio Polite
 Category: Uncategorized
 Slug: varfor-har-jag-hallit-kaften
 Status: published

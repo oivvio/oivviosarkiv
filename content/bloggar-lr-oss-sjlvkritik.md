@@ -1,6 +1,6 @@
 Title: Bloggar lär oss självkritik
 Date: 2004-11-19 12:15
-Author: oivvio polite
+Author: Oivvio Polite
 Category: General
 Slug: bloggar-lr-oss-sjlvkritik
 Status: published
@@ -49,7 +49,7 @@ Dagens Nyheter
  
 
 Redaktionen strök en mening i andra stycket utan att rådgöra med mig.
-Här i arkivet [brukar jag inte informera](/arkiv/om-arkivet) om sådana
+Här i arkivet [brukar jag inte informera](/pages/om-arkivet.html) om sådana
 bearbetningar i texterna men den här gången tyckte jag att det var
 befogat eftersom ingreppet kan uppfattas som en form av censur, om än i
 det lilla. Stycket blev också lite svårbegripligt som det såg ut i den

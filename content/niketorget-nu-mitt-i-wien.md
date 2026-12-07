@@ -1,6 +1,6 @@
 Title: Niketorget, nu mitt i Wien
 Date: 2003-10-25 17:37
-Author: oivvio polite
+Author: Oivvio Polite
 Category: General
 Slug: niketorget-nu-mitt-i-wien
 Status: published

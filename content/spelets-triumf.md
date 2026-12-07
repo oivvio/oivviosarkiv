@@ -1,6 +1,6 @@
 Title: Spelets triumf
 Date: 1996-07-14 21:18
-Author: oivvio polite
+Author: Oivvio Polite
 Category: General
 Slug: spelets-triumf
 Status: published

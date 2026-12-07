@@ -1,6 +1,6 @@
 Title: Tillväxt för poddradiokataloger
 Date: 2007-08-28 22:28
-Author: oivvio polite
+Author: Oivvio Polite
 Category: poddradio
 Slug: tillvaxt-for-poddradiokataloger
 Status: published

@@ -1,6 +1,6 @@
 Title: Ingen svanmärkning för engångs-dvd
 Date: 2003-09-14 17:34
-Author: oivvio polite
+Author: Oivvio Polite
 Category: General
 Slug: ingen-svanmrkning-fr-engngs-dvd
 Status: published

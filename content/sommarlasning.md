@@ -1,6 +1,6 @@
 Title: Sommarläsning
 Date: 2007-06-18 22:09
-Author: oivvio polite
+Author: Oivvio Polite
 Category: General
 Slug: sommarlasning
 Status: published

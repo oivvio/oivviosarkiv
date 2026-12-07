@@ -1,6 +1,6 @@
 Title: En intervju med Moki Cherry.
 Date: 2016-03-08 10:00
-Author: oivvio polite
+Author: Oivvio Polite
 Category: General
 Slug: moki-cherry
 Status: published

@@ -1,6 +1,6 @@
 Title: Marios scenario
 Date: 1997-05-25 11:28
-Author: oivvio polite
+Author: Oivvio Polite
 Category: General
 Slug: marios-scenario
 Status: published

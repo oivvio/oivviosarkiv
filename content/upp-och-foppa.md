@@ -1,6 +1,6 @@
 Title: Upp och Foppa
 Date: 1998-05-19 00:00
-Author: oivvio polite
+Author: Oivvio Polite
 Category: General
 Slug: upp-och-foppa
 Status: published

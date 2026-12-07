@@ -1,6 +1,6 @@
 Title: Reporter 2005!
 Date: 2004-10-01 19:50
-Author: oivvio polite
+Author: Oivvio Polite
 Category: General
 Slug: reporter-2005
 Status: published

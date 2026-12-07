@@ -1,6 +1,6 @@
 Title: Dåliga argument för att amma länge
 Date: 2004-05-24 23:01
-Author: oivvio polite
+Author: Oivvio Polite
 Category: General
 Slug: dliga-argument-fr-att-amma-lnge
 Status: published

@@ -1,6 +1,6 @@
 Title: Kuddkrig
 Date: 1996-09-02 21:24
-Author: oivvio polite
+Author: Oivvio Polite
 Category: General
 Slug: kuddkrig
 Status: published

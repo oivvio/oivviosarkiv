@@ -1,6 +1,6 @@
 Title: Adiam Tedros "Bekännelseaktens otillräcklighet" från Slut #2
 Date: 2012-10-15 10:20
-Author: oivvio polite
+Author: Oivvio Polite
 Category: Uncategorized
 Slug: adiam-tedros-bekannelseaktens-otillracklighet-fran-slut-2
 Status: published

@@ -1,6 +1,6 @@
 Title: Mirakel-mediet.
 Date: 1996-11-18 21:38
-Author: oivvio polite
+Author: Oivvio Polite
 Category: General
 Slug: mirakel-mediet
 Status: published

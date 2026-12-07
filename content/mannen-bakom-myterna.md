@@ -1,6 +1,6 @@
 Title: Mannen bakom myterna
 Date: 2004-03-01 17:44
-Author: oivvio polite
+Author: Oivvio Polite
 Category: General
 Slug: mannen-bakom-myterna
 Status: published

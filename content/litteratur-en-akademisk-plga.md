@@ -1,6 +1,6 @@
 Title: Litteratur. En akademisk plåga
 Date: 1998-03-23 23:40
-Author: oivvio polite
+Author: Oivvio Polite
 Category: General
 Slug: litteratur-en-akademisk-plga
 Status: published

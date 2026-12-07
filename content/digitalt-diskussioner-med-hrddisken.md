@@ -1,6 +1,6 @@
 Title: DIGITALT: Diskussioner med hårddisken. 
 Date: 1997-01-10 21:37
-Author: oivvio polite
+Author: Oivvio Polite
 Category: General
 Slug: digitalt-diskussioner-med-hrddisken
 Status: published

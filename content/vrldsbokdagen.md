@@ -1,6 +1,6 @@
 Title: Världsbokdagen. 
 Date: 1998-04-20 23:53
-Author: oivvio polite
+Author: Oivvio Polite
 Category: General
 Slug: vrldsbokdagen
 Status: published

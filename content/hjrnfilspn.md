@@ -1,6 +1,6 @@
 Title: Hjärnfilspån
 Date: 1996-10-19 21:29
-Author: oivvio polite
+Author: Oivvio Polite
 Category: General
 Slug: hjrnfilspn
 Status: published

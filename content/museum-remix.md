@@ -1,6 +1,6 @@
 Title: Museum Remix
 Date: 2008-03-27 09:38
-Author: oivvio polite
+Author: Oivvio Polite
 Category: General
 Slug: museum-remix
 Status: published

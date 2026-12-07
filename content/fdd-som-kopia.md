@@ -1,6 +1,6 @@
 Title: Född som kopia
 Date: 1999-07-21 13:10
-Author: oivvio polite
+Author: Oivvio Polite
 Category: General
 Slug: fdd-som-kopia
 Status: published

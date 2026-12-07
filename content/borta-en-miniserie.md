@@ -1,6 +1,6 @@
 Title: Borta - en miniserie
 Date: 1997-02-20 21:44
-Author: oivvio polite
+Author: Oivvio Polite
 Category: General
 Slug: borta-en-miniserie
 Status: published

@@ -1,6 +1,6 @@
 Title: Punktmarkering
 Date: 1996-06-25 21:15
-Author: oivvio polite
+Author: Oivvio Polite
 Category: General
 Slug: punktmarkering
 Status: published

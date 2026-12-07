@@ -1,6 +1,6 @@
 Title: Embrace the Backlash!
 Date: 2011-11-01 10:07
-Author: oivvio polite
+Author: Oivvio Polite
 Category: General
 Slug: embrace-the-backlash
 Status: published
@@ -20,5 +20,5 @@ och hans polare idag behöver slå tillbaka mot "den politiska
 korrektheten". Detta är något att fira.
 
 Jag firar med att reprisera [den första text jag skrev för Lawen
-Mohtadi](http://oivviosarkiv.polite.se/arkiv/backlash/) som handlar om
+Mohtadi](/2004/06/08/backlash/) som handlar om
 just backlash.

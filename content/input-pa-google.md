@@ -1,6 +1,6 @@
 Title: Input på Google?
 Date: 2009-08-25 10:19
-Author: oivvio polite
+Author: Oivvio Polite
 Category: General
 Tags: Add new tag
 Slug: input-pa-google

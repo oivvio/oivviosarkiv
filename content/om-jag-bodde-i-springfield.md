@@ -1,6 +1,6 @@
 Title: Om jag bodde i Springfield ...
 Date: 2007-08-22 13:14
-Author: oivvio polite
+Author: Oivvio Polite
 Category: General
 Slug: om-jag-bodde-i-springfield
 Status: published

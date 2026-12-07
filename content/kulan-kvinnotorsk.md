@@ -1,6 +1,6 @@
 Title: Kulan. Kvinnotorsk
 Date: 1998-07-25 00:16
-Author: oivvio polite
+Author: Oivvio Polite
 Category: General
 Slug: kulan-kvinnotorsk
 Status: published

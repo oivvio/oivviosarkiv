@@ -1,6 +1,6 @@
 Title: E-boken börjar att synas
 Date: 2004-07-09 14:15
-Author: oivvio polite
+Author: Oivvio Polite
 Category: General
 Slug: e-boken-brjar-att-synas
 Status: published

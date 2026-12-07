@@ -1,6 +1,6 @@
 Title: De saligas digitala ängder
 Date: 2003-11-08 17:39
-Author: oivvio polite
+Author: Oivvio Polite
 Category: General
 Slug: de-saligas-digitala-ngder
 Status: published

@@ -1,6 +1,6 @@
 Title: Digitalromantik
 Date: 1996-11-01 21:34
-Author: oivvio polite
+Author: Oivvio Polite
 Category: General
 Slug: digitalromantik
 Status: published

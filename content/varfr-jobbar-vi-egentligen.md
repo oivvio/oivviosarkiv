@@ -1,6 +1,6 @@
 Title: Varför jobbar vi egentligen? 
 Date: 2001-07-05 14:04
-Author: oivvio polite
+Author: Oivvio Polite
 Category: General
 Slug: varfr-jobbar-vi-egentligen
 Status: published

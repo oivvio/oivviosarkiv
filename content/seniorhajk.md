@@ -1,6 +1,6 @@
 Title: Seniorhajk
 Date: 1997-03-17 11:11
-Author: oivvio polite
+Author: Oivvio Polite
 Category: General
 Slug: seniorhajk
 Status: published

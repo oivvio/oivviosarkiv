@@ -1,6 +1,6 @@
 Title: Angelägen till 100 procent
 Date: 1997-06-25 11:45
-Author: oivvio polite
+Author: Oivvio Polite
 Category: General
 Slug: angelgen-till-100-procent
 Status: published

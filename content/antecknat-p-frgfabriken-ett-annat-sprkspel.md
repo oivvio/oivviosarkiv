@@ -1,6 +1,6 @@
 Title: Antecknat på Färgfabriken. Ett annat språkspel
 Date: 1998-04-21 23:56
-Author: oivvio polite
+Author: Oivvio Polite
 Category: General
 Slug: antecknat-p-frgfabriken-ett-annat-sprkspel
 Status: published

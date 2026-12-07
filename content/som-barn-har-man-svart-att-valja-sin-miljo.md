@@ -1,6 +1,6 @@
 Title: Som barn har man svårt att välja sin miljö
 Date: 2009-12-09 15:19
-Author: oivvio polite
+Author: Oivvio Polite
 Category: General
 Slug: som-barn-har-man-svart-att-valja-sin-miljo
 Status: published

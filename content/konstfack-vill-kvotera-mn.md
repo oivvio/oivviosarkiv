@@ -1,6 +1,6 @@
 Title: Konstfack vill kvotera män
 Date: 2004-04-24 17:51
-Author: oivvio polite
+Author: Oivvio Polite
 Category: General
 Slug: konstfack-vill-kvotera-mn
 Status: published

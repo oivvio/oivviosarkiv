@@ -1,6 +1,6 @@
 Title: Kritik som statistik.
 Date: 2004-05-10 17:53
-Author: oivvio polite
+Author: Oivvio Polite
 Category: General
 Slug: kritik-som-statistik
 Status: published

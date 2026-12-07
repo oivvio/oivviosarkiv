@@ -1,6 +1,6 @@
 Title: En ras är en ras är en ras.
 Date: 1996-06-03 08:05
-Author: oivvio polite
+Author: Oivvio Polite
 Category: General
 Slug: en-ras-r-en-ras-r-en-ras
 Status: published

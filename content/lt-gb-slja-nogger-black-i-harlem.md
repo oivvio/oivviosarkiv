@@ -1,6 +1,6 @@
 Title: Låt GB sälja "Nogger black" i Harlem.
 Date: 2005-04-16 10:34
-Author: oivvio polite
+Author: Oivvio Polite
 Category: General
 Slug: lt-gb-slja-nogger-black-i-harlem
 Status: published

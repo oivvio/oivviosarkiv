@@ -1,6 +1,6 @@
 Title: Rasism efter flodvågen
 Date: 2005-01-11 11:04
-Author: oivvio polite
+Author: Oivvio Polite
 Category: radio
 Slug: rasism-efter-flodvgen
 Status: published

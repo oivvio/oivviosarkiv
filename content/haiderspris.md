@@ -1,6 +1,6 @@
 Title: Haiderspris
 Date: 1999-10-05 13:54
-Author: oivvio polite
+Author: Oivvio Polite
 Category: General
 Slug: haiderspris
 Status: published

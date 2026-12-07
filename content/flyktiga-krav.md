@@ -1,6 +1,6 @@
 Title: Flyktiga krav
 Date: 1998-07-07 23:41
-Author: oivvio polite
+Author: Oivvio Polite
 Category: General
 Slug: flyktiga-krav
 Status: published

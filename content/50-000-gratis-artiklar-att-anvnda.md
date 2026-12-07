@@ -1,6 +1,6 @@
 Title: 50 000 gratis artiklar att använda
 Date: 2004-11-03 11:10
-Author: oivvio polite
+Author: Oivvio Polite
 Category: General
 Slug: 50-000-gratis-artiklar-att-anvnda
 Status: published

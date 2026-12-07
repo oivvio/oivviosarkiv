@@ -1,6 +1,6 @@
 Title: Nixons lakejer
 Date: 2007-09-21 11:11
-Author: oivvio polite
+Author: Oivvio Polite
 Category: radio
 Slug: nixons-lakejer
 Status: published

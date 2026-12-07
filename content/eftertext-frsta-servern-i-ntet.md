@@ -1,6 +1,6 @@
 Title: Eftertext. Första servern i nätet.
 Date: 1997-09-20 12:24
-Author: oivvio polite
+Author: Oivvio Polite
 Category: General
 Slug: eftertext-frsta-servern-i-ntet
 Status: published

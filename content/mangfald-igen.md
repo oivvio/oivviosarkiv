@@ -1,6 +1,6 @@
 Title: Mångfald - igen
 Date: 2005-05-28 22:05
-Author: oivvio polite
+Author: Oivvio Polite
 Category: General
 Slug: mangfald-igen
 Status: published

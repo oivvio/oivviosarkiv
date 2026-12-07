@@ -1,6 +1,6 @@
 Title: Välartikulerat
 Date: 1997-04-02 11:18
-Author: oivvio polite
+Author: Oivvio Polite
 Category: General
 Slug: vlartikulerat
 Status: published

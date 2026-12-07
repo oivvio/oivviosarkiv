@@ -1,6 +1,6 @@
 Title: Kaospraktik 
 Date: 1999-01-13 12:40
-Author: oivvio polite
+Author: Oivvio Polite
 Category: General
 Slug: kaospraktik
 Status: published

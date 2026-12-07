@@ -1,6 +1,6 @@
 Title: Mejl till Herman Lindqvist
 Date: 2007-10-16 20:14
-Author: oivvio polite
+Author: Oivvio Polite
 Category: General
 Slug: mejl-till-herman-lindqvist
 Status: published

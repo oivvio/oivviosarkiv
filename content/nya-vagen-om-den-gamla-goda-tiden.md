@@ -1,6 +1,6 @@
 Title: Nya Vågen om den gamla goda tiden
 Date: 2009-05-08 07:55
-Author: oivvio polite
+Author: Oivvio Polite
 Category: General
 Slug: nya-vagen-om-den-gamla-goda-tiden
 Status: published

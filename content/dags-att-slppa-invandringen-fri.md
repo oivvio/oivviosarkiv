@@ -1,6 +1,6 @@
 Title: Dags att släppa invandringen fri?
 Date: 2005-04-22 14:06
-Author: oivvio polite
+Author: Oivvio Polite
 Category: General
 Slug: dags-att-slppa-invandringen-fri
 Status: published

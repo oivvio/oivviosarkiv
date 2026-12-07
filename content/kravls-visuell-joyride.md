@@ -1,6 +1,6 @@
 Title: Kravlös visuell joyride
 Date: 1998-08-08 00:18
-Author: oivvio polite
+Author: Oivvio Polite
 Category: General
 Slug: kravls-visuell-joyride
 Status: published

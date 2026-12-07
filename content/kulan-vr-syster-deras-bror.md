@@ -1,6 +1,6 @@
 Title: Kulan: Vår syster, deras bror
 Date: 1997-01-11 21:39
-Author: oivvio polite
+Author: Oivvio Polite
 Category: General
 Slug: kulan-vr-syster-deras-bror
 Status: published

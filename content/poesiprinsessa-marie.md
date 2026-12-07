@@ -1,6 +1,6 @@
 Title: Poesiprinsessa Marie
 Date: 1997-05-27 11:30
-Author: oivvio polite
+Author: Oivvio Polite
 Category: General
 Slug: poesiprinsessa-marie
 Status: published

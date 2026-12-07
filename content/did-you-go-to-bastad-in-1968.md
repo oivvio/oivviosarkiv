@@ -1,6 +1,6 @@
 Title: Did you go to Båstad in 1968? Get in touch! 
 Date: 2010-02-05 12:08
-Author: oivvio polite
+Author: Oivvio Polite
 Category: General
 Slug: did-you-go-to-bastad-in-1968
 Status: published

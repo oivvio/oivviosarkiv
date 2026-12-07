@@ -1,9 +1,9 @@
 Title: Undersök rättsväsendet i stället. 
 Date: 2004-06-07 14:14
-Author: oivvio polite
+Author: Oivvio Polite
 Category: General
 Slug: undersk-rttsvsendet-i-stllet-2
-Status: published
+Status: draft
 
 Forskning om invandrarbrott måste byta fokus.
 

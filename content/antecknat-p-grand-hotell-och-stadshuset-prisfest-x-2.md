@@ -1,6 +1,6 @@
 Title: Antecknat på Grand Hotell och Stadshuset. Prisfest x 2
 Date: 1997-06-07 11:33
-Author: oivvio polite
+Author: Oivvio Polite
 Category: General
 Slug: antecknat-p-grand-hotell-och-stadshuset-prisfest-x-2
 Status: published

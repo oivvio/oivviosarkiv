@@ -1,6 +1,6 @@
 Title: Minnets kemi
 Date: 1998-07-09 00:11
-Author: oivvio polite
+Author: Oivvio Polite
 Category: General
 Slug: minnets-kemi
 Status: published

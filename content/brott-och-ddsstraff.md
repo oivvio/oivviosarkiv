@@ -1,6 +1,6 @@
 Title: Brott och dödsstraff
 Date: 1998-02-04 23:36
-Author: oivvio polite
+Author: Oivvio Polite
 Category: General
 Slug: brott-och-ddsstraff
 Status: published

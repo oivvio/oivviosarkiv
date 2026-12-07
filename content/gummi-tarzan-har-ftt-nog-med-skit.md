@@ -1,6 +1,6 @@
 Title: Gummi-Tarzan har fått nog med skit
 Date: 2003-09-06 17:32
-Author: oivvio polite
+Author: Oivvio Polite
 Category: General
 Slug: gummi-tarzan-har-ftt-nog-med-skit
 Status: published

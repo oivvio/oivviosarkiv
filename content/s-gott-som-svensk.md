@@ -1,6 +1,6 @@
 Title: Så gott som svensk?
 Date: 1996-04-11 18:12
-Author: oivvio polite
+Author: Oivvio Polite
 Category: General
 Slug: s-gott-som-svensk
 Status: published

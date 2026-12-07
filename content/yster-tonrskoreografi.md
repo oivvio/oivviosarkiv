@@ -1,6 +1,6 @@
 Title: Yster tonårskoreografi
 Date: 1996-06-13 08:11
-Author: oivvio polite
+Author: Oivvio Polite
 Category: General
 Slug: yster-tonrskoreografi
 Status: draft

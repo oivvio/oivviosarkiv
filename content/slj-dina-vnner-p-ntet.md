@@ -1,6 +1,6 @@
 Title: Sälj dina vänner På nätet!
 Date: 1999-07-29 13:13
-Author: oivvio polite
+Author: Oivvio Polite
 Category: General
 Slug: slj-dina-vnner-p-ntet
 Status: published

@@ -1,6 +1,6 @@
 Title: Förlagd mångfald
 Date: 1999-10-21 13:55
-Author: oivvio polite
+Author: Oivvio Polite
 Category: General
 Slug: frlagd-mngfald
 Status: published

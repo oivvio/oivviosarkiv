@@ -1,6 +1,6 @@
 Title: Leopold Bloom - nu som virus
 Date: 2004-06-21 22:25
-Author: oivvio polite
+Author: Oivvio Polite
 Category: General
 Slug: leopold-bloom-nu-som-virus
 Status: published

@@ -1,6 +1,6 @@
 Title: Simulantschack
 Date: 1999-02-11 12:43
-Author: oivvio polite
+Author: Oivvio Polite
 Category: General
 Slug: simulantschack
 Status: published

@@ -1,6 +1,6 @@
 Title: Microsofts växande makt över medierna oroar
 Date: 2001-07-03 14:02
-Author: oivvio polite
+Author: Oivvio Polite
 Category: General
 Slug: microsofts-vxande-makt-ver-medierna-oroar
 Status: published

@@ -1,6 +1,6 @@
 Title: Integration i själva verket?
 Date: 1999-03-06 12:47
-Author: oivvio polite
+Author: Oivvio Polite
 Category: General
 Slug: integration-i-sjlva-verket
 Status: published

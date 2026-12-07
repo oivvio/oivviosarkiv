@@ -1,6 +1,6 @@
 Title: Tinfärskt.
 Date: 1996-03-17 07:57
-Author: oivvio polite
+Author: Oivvio Polite
 Category: General
 Slug: tinfrskt
 Status: published

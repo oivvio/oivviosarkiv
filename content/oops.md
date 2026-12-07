@@ -1,6 +1,6 @@
 Title: Oops
 Date: 2008-04-07 08:38
-Author: oivvio polite
+Author: Oivvio Polite
 Category: General
 Slug: oops
 Status: published

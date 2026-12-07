@@ -1,6 +1,6 @@
 Title: Kör inte ut dom!
 Date: 1998-06-18 00:06
-Author: oivvio polite
+Author: Oivvio Polite
 Category: General
 Slug: kr-inte-ut-dom
 Status: published

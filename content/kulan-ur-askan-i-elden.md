@@ -1,6 +1,6 @@
 Title: Kulan. Ur askan i elden
 Date: 1998-07-30 00:16
-Author: oivvio polite
+Author: Oivvio Polite
 Category: General
 Slug: kulan-ur-askan-i-elden
 Status: published

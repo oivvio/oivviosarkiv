@@ -1,6 +1,6 @@
 Title: Test: Är skämtet roligt eller är du bara full med skit?
 Date: 2013-07-26 22:42
-Author: oivvio polite
+Author: Oivvio Polite
 Category: Uncategorized
 Slug: test-ar-skamtet-roligt-eller-ar-du-bara-full-med-skit
 Status: published

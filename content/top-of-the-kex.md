@@ -1,6 +1,6 @@
 Title: Top of the kex
 Date: 1999-07-22 13:11
-Author: oivvio polite
+Author: Oivvio Polite
 Category: General
 Slug: top-of-the-kex
 Status: published

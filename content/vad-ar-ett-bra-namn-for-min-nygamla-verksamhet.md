@@ -1,6 +1,6 @@
 Title: Vad är ett bra namn för min nygamla verksamhet?
 Date: 2010-09-09 13:46
-Author: oivvio polite
+Author: Oivvio Polite
 Category: General
 Slug: vad-ar-ett-bra-namn-for-min-nygamla-verksamhet
 Status: published

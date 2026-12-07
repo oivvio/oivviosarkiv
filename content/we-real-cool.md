@@ -1,6 +1,6 @@
 Title: We real cool. 
 Date: 2004-08-12 22:44
-Author: oivvio polite
+Author: Oivvio Polite
 Category: radio
 Slug: we-real-cool
 Status: published

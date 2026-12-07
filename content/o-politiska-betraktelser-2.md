@@ -1,6 +1,6 @@
 Title: o. politiska betraktelser
 Date: 1996-06-10 17:18
-Author: oivvio polite
+Author: Oivvio Polite
 Category: General
 Slug: o-politiska-betraktelser-2
 Status: published

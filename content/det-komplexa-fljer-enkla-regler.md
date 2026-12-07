@@ -1,6 +1,6 @@
 Title: Det komplexa följer enkla regler
 Date: 2002-07-23 14:36
-Author: oivvio polite
+Author: Oivvio Polite
 Category: General
 Slug: det-komplexa-fljer-enkla-regler
 Status: published

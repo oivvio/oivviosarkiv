@@ -1,6 +1,6 @@
 Title: Är Lilla Hjärtat en Pickaninny?
 Date: 2013-04-09 12:21
-Author: oivvio polite
+Author: Oivvio Polite
 Category: Uncategorized
 Slug: ar-lilla-hjartat-en-pickaninny
 Status: published

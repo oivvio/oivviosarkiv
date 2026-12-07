@@ -1,6 +1,6 @@
 Title: Marquez stannar borta
 Date: 1997-02-24 09:56
-Author: oivvio polite
+Author: Oivvio Polite
 Category: General
 Slug: marquez-stannar-borta
 Status: published

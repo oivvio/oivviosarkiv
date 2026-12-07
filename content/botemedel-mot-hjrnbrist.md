@@ -1,6 +1,6 @@
 Title: Botemedel mot hjärnbrist?
 Date: 1997-07-18 11:50
-Author: oivvio polite
+Author: Oivvio Polite
 Category: General
 Slug: botemedel-mot-hjrnbrist
 Status: published

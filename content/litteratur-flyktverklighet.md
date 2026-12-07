@@ -1,6 +1,6 @@
 Title: Litteratur.  Flyktverklighet.
 Date: 1999-07-10 13:07
-Author: oivvio polite
+Author: Oivvio Polite
 Category: General
 Slug: litteratur-flyktverklighet
 Status: published

@@ -1,6 +1,6 @@
 Title: Vasst om judisk skuld
 Date: 2004-08-31 14:18
-Author: oivvio polite
+Author: Oivvio Polite
 Category: General
 Slug: vasst-om-judisk-skuld
 Status: published

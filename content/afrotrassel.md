@@ -1,6 +1,6 @@
 Title: Afrotrassel
 Date: 1997-07-24 12:11
-Author: oivvio polite
+Author: Oivvio Polite
 Category: General
 Slug: afrotrassel
 Status: published

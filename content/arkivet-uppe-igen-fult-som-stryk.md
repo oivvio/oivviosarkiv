@@ -1,6 +1,6 @@
 Title: Arkivet uppe igen. Fult som stryk.
 Date: 2012-04-18 10:24
-Author: oivvio polite
+Author: Oivvio Polite
 Category: Uncategorized
 Slug: arkivet-uppe-igen-fult-som-stryk
 Status: published

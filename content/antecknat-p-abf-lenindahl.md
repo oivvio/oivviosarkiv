@@ -1,6 +1,6 @@
 Title: Antecknat på ABF: Lenindahl?
 Date: 1999-05-20 12:57
-Author: oivvio polite
+Author: Oivvio Polite
 Category: General
 Slug: antecknat-p-abf-lenindahl
 Status: published

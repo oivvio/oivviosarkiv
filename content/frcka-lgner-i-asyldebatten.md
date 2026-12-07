@@ -1,6 +1,6 @@
 Title: Fräcka lögner i asyldebatten
 Date: 2003-11-11 17:40
-Author: oivvio polite
+Author: Oivvio Polite
 Category: General
 Slug: frcka-lgner-i-asyldebatten
 Status: published

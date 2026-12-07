@@ -1,6 +1,6 @@
 Title: Re:pris
 Date: 1996-06-15 08:13
-Author: oivvio polite
+Author: Oivvio Polite
 Category: General
 Slug: repris
 Status: published

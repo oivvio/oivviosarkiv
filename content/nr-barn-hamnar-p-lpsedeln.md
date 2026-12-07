@@ -1,6 +1,6 @@
 Title: När barn hamnar på löpsedeln
 Date: 2004-10-04 14:21
-Author: oivvio polite
+Author: Oivvio Polite
 Category: General
 Slug: nr-barn-hamnar-p-lpsedeln
 Status: published

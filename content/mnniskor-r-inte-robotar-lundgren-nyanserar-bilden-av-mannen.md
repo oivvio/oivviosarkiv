@@ -1,6 +1,6 @@
 Title: Människor är inte robotar. Lundgren nyanserar bilden av mannen.
 Date: 2005-05-28 14:01
-Author: oivvio polite
+Author: Oivvio Polite
 Category: General
 Slug: mnniskor-r-inte-robotar-lundgren-nyanserar-bilden-av-mannen
 Status: published

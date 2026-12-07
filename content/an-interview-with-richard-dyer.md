@@ -1,6 +1,6 @@
 Title: An interview with Richard Dyer
 Date: 2007-04-18 12:22
-Author: oivvio polite
+Author: Oivvio Polite
 Category: radio
 Slug: an-interview-with-richard-dyer
 Status: published

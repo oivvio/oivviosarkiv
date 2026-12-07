@@ -1,6 +1,6 @@
 Title: Antecknat.
 Date: 1999-04-15 12:54
-Author: oivvio polite
+Author: Oivvio Polite
 Category: General
 Slug: antecknat
 Status: published

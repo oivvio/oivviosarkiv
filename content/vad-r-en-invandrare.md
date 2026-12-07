@@ -1,6 +1,6 @@
 Title: Vad är en invandrare?
 Date: 1998-09-29 00:25
-Author: oivvio polite
+Author: Oivvio Polite
 Category: General
 Slug: vad-r-en-invandrare
 Status: published

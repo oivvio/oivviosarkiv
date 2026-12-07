@@ -1,6 +1,6 @@
 Title: Moderaterna mot Apartheid?
 Date: 2011-10-25 09:58
-Author: oivvio polite
+Author: Oivvio Polite
 Category: General
 Slug: moderaterna-mot-apartheid
 Status: published
@@ -60,4 +60,4 @@ nedan från samma dag:
 Det här blev lite kort eftersom jag nu måste återgå till arbetslinjen.
 Vill du veta mer om Sverige och Apartheid kan du lyssna på dokumentären
 som jag och Siri Ambjörnsson [gjorde för P3-dokumentär förra
-året](http://oivviosarkiv.polite.se/arkiv/bastad-3-maj-1968/).
+året](/2010/06/22/bastad-3-maj-1968/).

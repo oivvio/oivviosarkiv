@@ -1,6 +1,6 @@
 Title: Etnograffiti.
 Date: 1996-10-30 21:31
-Author: oivvio polite
+Author: Oivvio Polite
 Category: General
 Slug: etnograffiti
 Status: published

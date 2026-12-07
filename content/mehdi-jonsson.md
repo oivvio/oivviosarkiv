@@ -1,6 +1,6 @@
 Title: Mehdi Jonsson
 Date: 2004-11-30 21:21
-Author: oivvio polite
+Author: Oivvio Polite
 Category: radio
 Slug: mehdi-jonsson
 Status: published

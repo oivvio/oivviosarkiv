@@ -1,6 +1,6 @@
 Title: Dom dumma döms
 Date: 1999-04-08 12:51
-Author: oivvio polite
+Author: Oivvio Polite
 Category: General
 Slug: dom-dumma-dms
 Status: published

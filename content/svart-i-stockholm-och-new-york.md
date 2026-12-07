@@ -1,6 +1,6 @@
 Title: Svart i Stockholm och New York
 Date: 1992-05-24 00:00
-Author: oivvio polite
+Author: Oivvio Polite
 Category: General
 Slug: svart-i-stockholm-och-new-york
 Status: published

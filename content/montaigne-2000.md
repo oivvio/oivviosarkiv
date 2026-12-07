@@ -1,6 +1,6 @@
 Title: Montaigne 2000
 Date: 2000-01-25 13:59
-Author: oivvio polite
+Author: Oivvio Polite
 Category: General
 Slug: montaigne-2000
 Status: published

@@ -1,6 +1,6 @@
 Title: Humor handlar om tajmning
 Date: 2004-09-03 14:18
-Author: oivvio polite
+Author: Oivvio Polite
 Category: General
 Slug: humor-handlar-om-tajmning
 Status: published

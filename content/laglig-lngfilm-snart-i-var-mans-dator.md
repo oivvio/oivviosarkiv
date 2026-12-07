@@ -1,6 +1,6 @@
 Title: Laglig långfilm snart i var mans dator
 Date: 2004-03-09 17:44
-Author: oivvio polite
+Author: Oivvio Polite
 Category: General
 Slug: laglig-lngfilm-snart-i-var-mans-dator
 Status: published

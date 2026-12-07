@@ -1,6 +1,6 @@
 Title: De andras ansikten
 Date: 1997-11-05 12:29
-Author: oivvio polite
+Author: Oivvio Polite
 Category: General
 Slug: de-andras-ansikten
 Status: published

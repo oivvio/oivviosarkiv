@@ -1,6 +1,6 @@
 Title: Spelas eller överspelas?
 Date: 1997-04-05 11:19
-Author: oivvio polite
+Author: Oivvio Polite
 Category: General
 Slug: spelas-eller-verspelas
 Status: published

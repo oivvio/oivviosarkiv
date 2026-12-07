@@ -1,6 +1,6 @@
 Title: Hårddisken sjunger i skymningen
 Date: 1997-05-30 11:32
-Author: oivvio polite
+Author: Oivvio Polite
 Category: General
 Slug: hrddisken-sjunger-i-skymningen
 Status: published

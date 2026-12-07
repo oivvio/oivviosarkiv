@@ -1,6 +1,6 @@
 Title: Vårt behov av rasism
 Date: 2007-08-25 08:20
-Author: oivvio polite
+Author: Oivvio Polite
 Category: General
 Slug: vart-behov-av-rasism
 Status: published

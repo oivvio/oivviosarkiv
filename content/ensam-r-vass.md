@@ -1,6 +1,6 @@
 Title: Ensam är vass
 Date: 1996-06-22 21:14
-Author: oivvio polite
+Author: Oivvio Polite
 Category: General
 Slug: ensam-r-vass
 Status: published

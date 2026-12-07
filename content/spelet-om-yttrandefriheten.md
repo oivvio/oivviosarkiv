@@ -1,6 +1,6 @@
 Title: Spelet om yttrandefriheten. 
 Date: 1998-05-30 00:03
-Author: oivvio polite
+Author: Oivvio Polite
 Category: General
 Slug: spelet-om-yttrandefriheten
 Status: published

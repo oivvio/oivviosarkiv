@@ -1,6 +1,6 @@
 Title: Harlem Harlem.
 Date: 2004-10-19 14:55
-Author: oivvio polite
+Author: Oivvio Polite
 Category: radio
 Slug: harlem-harlem
 Status: published

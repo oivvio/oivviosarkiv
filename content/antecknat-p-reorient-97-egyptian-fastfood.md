@@ -1,6 +1,6 @@
 Title: Antecknat på Re:Orient 97:  Egyptian fastfood
 Date: 1997-06-14 11:42
-Author: oivvio polite
+Author: Oivvio Polite
 Category: General
 Slug: antecknat-p-reorient-97-egyptian-fastfood
 Status: published

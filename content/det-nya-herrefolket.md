@@ -1,6 +1,6 @@
 Title: Det nya herrefolket
 Date: 1997-03-21 11:15
-Author: oivvio polite
+Author: Oivvio Polite
 Category: General
 Slug: det-nya-herrefolket
 Status: published

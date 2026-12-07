@@ -1,6 +1,6 @@
 Title: You're so fucking Swedish!
 Date: 2007-11-20 12:02
-Author: oivvio polite
+Author: Oivvio Polite
 Category: General
 Slug: youre-so-fucking-swedish
 Status: published

@@ -1,6 +1,6 @@
 Title: Snabbmatsjätte stämmer kritiker
 Date: 2003-06-03 17:29
-Author: oivvio polite
+Author: Oivvio Polite
 Category: General
 Slug: snabbmatsjtte-stmmer-kritiker
 Status: published

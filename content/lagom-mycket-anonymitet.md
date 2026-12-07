@@ -1,6 +1,6 @@
 Title: Lagom mycket anonymitet
 Date: 2003-05-08 17:26
-Author: oivvio polite
+Author: Oivvio Polite
 Category: General
 Slug: lagom-mycket-anonymitet
 Status: published

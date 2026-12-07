@@ -1,6 +1,6 @@
 Title: Ryktet om mitt stöd är överdrivet 
 Date: 2000-01-14 13:58
-Author: oivvio polite
+Author: Oivvio Polite
 Category: General
 Slug: ryktet-om-mitt-std-r-verdrivet
 Status: published

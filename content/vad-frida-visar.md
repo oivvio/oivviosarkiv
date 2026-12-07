@@ -1,6 +1,6 @@
 Title: Vad Frida visar
 Date: 1999-05-03 12:55
-Author: oivvio polite
+Author: Oivvio Polite
 Category: General
 Slug: vad-frida-visar
 Status: published

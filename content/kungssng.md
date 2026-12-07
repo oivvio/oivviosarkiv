@@ -1,6 +1,6 @@
 Title: Kungssång
 Date: 1996-06-15 08:12
-Author: oivvio polite
+Author: Oivvio Polite
 Category: General
 Slug: kungssng
 Status: published

@@ -1,6 +1,6 @@
 Title: Inringad
 Date: 1996-03-30 17:12
-Author: oivvio polite
+Author: Oivvio Polite
 Category: General
 Slug: inringad-2
 Status: published

@@ -1,6 +1,6 @@
 Title: Ras, språk och ordning.
 Date: 1996-02-20 13:28
-Author: oivvio polite
+Author: Oivvio Polite
 Category: General
 Slug: ras-sprk-och-ordning
 Status: published

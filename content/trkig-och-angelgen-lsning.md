@@ -1,6 +1,6 @@
 Title: Tråkig och angelägen läsning
 Date: 2003-06-16 17:30
-Author: oivvio polite
+Author: Oivvio Polite
 Category: General
 Slug: trkig-och-angelgen-lsning
 Status: published

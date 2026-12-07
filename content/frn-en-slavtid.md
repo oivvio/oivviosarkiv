@@ -1,6 +1,6 @@
 Title: Från en slavtid
 Date: 1998-02-26 23:39
-Author: oivvio polite
+Author: Oivvio Polite
 Category: General
 Slug: frn-en-slavtid
 Status: published

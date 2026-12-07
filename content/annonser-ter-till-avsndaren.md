@@ -1,6 +1,6 @@
 Title: Annonser åter till avsändaren
 Date: 2003-04-29 17:25
-Author: oivvio polite
+Author: Oivvio Polite
 Category: General
 Slug: annonser-ter-till-avsndaren
 Status: published

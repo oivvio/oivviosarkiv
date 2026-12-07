@@ -1,6 +1,6 @@
 Title: Populära Orienten.
 Date: 1998-06-17 00:04
-Author: oivvio polite
+Author: Oivvio Polite
 Category: General
 Slug: populra-orienten
 Status: published

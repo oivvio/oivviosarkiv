@@ -1,6 +1,6 @@
 Title: Caution wet floor
 Date: 2007-01-25 10:07
-Author: oivvio polite
+Author: Oivvio Polite
 Category: General
 Slug: caution-wet-floor
 Status: published

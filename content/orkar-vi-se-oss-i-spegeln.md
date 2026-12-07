@@ -1,6 +1,6 @@
 Title: Orkar vi se oss i spegeln?
 Date: 2004-12-09 11:34
-Author: oivvio polite
+Author: Oivvio Polite
 Category: General
 Slug: orkar-vi-se-oss-i-spegeln
 Status: published

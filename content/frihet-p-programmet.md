@@ -1,6 +1,6 @@
 Title: Frihet på programmet. 
 Date: 2000-04-25 14:00
-Author: oivvio polite
+Author: Oivvio Polite
 Category: General
 Slug: frihet-p-programmet
 Status: published

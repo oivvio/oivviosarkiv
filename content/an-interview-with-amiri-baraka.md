@@ -1,6 +1,6 @@
 Title: An interview with Amiri Baraka
 Date: 2014-01-09 23:55
-Author: oivvio polite
+Author: Oivvio Polite
 Category: Uncategorized
 Slug: an-interview-with-amiri-baraka
 Status: published
