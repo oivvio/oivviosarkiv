@@ -5,14 +5,14 @@ Category: General
 Slug: did-you-go-to-bastad-in-1968
 Status: published
 
-[caption id="attachment\_318" align="alignright" width="0"]![Connie
+![Connie
 Matthews, one of the Black Panther activists who lived in Scandinavia
 during the 1960ies. Here in an interview in the Danish newspaper \*Land
 og Folk\* from September
 1969.](http://oivviosarkiv.files.wordpress.com/2010/02/connie_matthews1.png "connie_matthews1")
 Connie Matthews, one of the Black Panthers who lived in Scandinavia
 during the 1960-ies. Here in an 1969 interview in "Land og
-Folk".[/caption]
+Folk".
 
 In the 1968 Davis Cup tennis tournament Sweden was pitted against  
 Rhodesia. The fact that the Swedish team where to meet that of an  

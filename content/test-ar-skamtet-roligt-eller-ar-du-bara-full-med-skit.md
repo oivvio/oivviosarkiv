@@ -5,7 +5,7 @@ Category: Uncategorized
 Slug: test-ar-skamtet-roligt-eller-ar-du-bara-full-med-skit
 Status: published
 
-[youtube=http://www.youtube.com/watch?v=EvZhsouPFS4&w=420&h=315]
+<iframe width="100%" height="360" src="https://www.youtube-nocookie.com/embed/EvZhsouPFS4" frameborder="0" allowfullscreen></iframe>
 
 Här är ett enkelt test som du kan göra nästa gång du har kokat upp
 komiskt kanonmaterial om svarta som du inte vill att världen skall gå

@@ -6,7 +6,7 @@ Slug: an-interview-with-amiri-baraka
 Status: published
 
 [![Amiri Baraka in his home in Newark,
-NJ](http://oivviosarkiv.files.wordpress.com/2014/01/img_1758.jpg?w=500)](http://oivviosarkiv.files.wordpress.com/2014/01/img_1758.jpg)
+NJ](/wp-content/uploads/2014/01/img_1758.jpg)](/wp-content/uploads/2014/01/img_1758.jpg)
 
 As  part of my research for a book project on Allen Polite I did an
 interview with Amiri Baraka in his home on February 23 2009. Polite and

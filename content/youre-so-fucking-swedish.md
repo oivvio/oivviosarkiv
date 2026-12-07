@@ -19,7 +19,7 @@ tråckla ihop mina olika dansminnen till ett dansnummer på fem minuter.
 Här är den koregrafiska skissen.
 
 [![Koreografin till mitt
-mästerverk](http://oivviosarkiv.files.wordpress.com/2007/11/koreografi.jpg)](http://oivviosarkiv.files.wordpress.com/2007/11/koreografi.jpg "Koreografin till mitt mästerverk")
+mästerverk](/wp-content/uploads/2007/11/koreografi.jpg)](/wp-content/uploads/2007/11/koreografi.jpg "Koreografin till mitt mästerverk")
 
 Update: [SvD](http://www.svd.se/kulturnoje/scen/artikel_613601.svd) och
 [DN](http://www.dn.se/DNet/jsp/polopoly.jsp?d=2205&a=717156) har varsin

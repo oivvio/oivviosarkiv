@@ -17,7 +17,7 @@ his role in the founding of [The London Lesbian & Gay Film
 Festival](http://www.llgff.org.uk/) and lots more. The version is pretty
 much the raw unedited two hour interview.
 
-[audio:http://files.polite.se/audio/m06\_20061210\_richard\_dyer.mp3]
+<audio controls preload="none" src="/audio/m06_20061210_richard_dyer.mp3"></audio>
 
 [Download the mp3 file. 51
-MB](http://files.polite.se/audio/m06_20061210_richard_dyer.mp3)
+MB](/audio/m06_20061210_richard_dyer.mp3)

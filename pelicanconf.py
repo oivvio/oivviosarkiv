@@ -31,11 +31,13 @@ ARTICLE_SAVE_AS = '{date:%Y}/{date:%m}/{date:%d}/{slug}/index.html'
 DISPLAY_PAGES_ON_MENU = False  # Pages added explicitly via MENUITEMS instead
 DISPLAY_CATEGORIES_ON_MENU = False
 
-STATIC_PATHS = ['images', 'pdfs', 'audio', 'extra']
-# extra/ holds plain HTML files (redirect stubs) that must be copied as-is,
+# wp-content/ and oaimages/ hold media recovered from the Wayback Machine at
+# the paths the old WordPress/hand-made site used.
+STATIC_PATHS = ['images', 'pdfs', 'audio', 'extra', 'wp-content', 'oaimages']
+# extra/ and wp-content/ hold plain HTML files (redirect stubs, a JabRef export) that must be copied as-is,
 # not parsed as articles or pages.
-ARTICLE_EXCLUDES = ['pages', 'extra']
-PAGE_EXCLUDES = ['extra']
+ARTICLE_EXCLUDES = ['pages', 'extra', 'wp-content']
+PAGE_EXCLUDES = ['extra', 'wp-content']
 # Drafts are not published at all (Pelican's default puts them under /drafts/,
 # publicly reachable).
 DRAFT_SAVE_AS = ''

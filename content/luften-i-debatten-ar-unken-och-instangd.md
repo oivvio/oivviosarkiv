@@ -6,7 +6,7 @@ Slug: luften-i-debatten-ar-unken-och-instangd
 Status: published
 
 [![luften i debatten är unken och
-instängd](http://oivviosarkiv.files.wordpress.com/2013/09/luften-i-debatten-c3a4r-unken-och-instc3a4ngd.jpg?w=500 "Luften i debatten är unken och instängd")](http://oivviosarkiv.files.wordpress.com/2013/09/luften-i-debatten-c3a4r-unken-och-instc3a4ngd.jpg)
+instängd](/wp-content/uploads/2013/09/luften-i-debatten-c3a4r-unken-och-instc3a4ngd.jpg "Luften i debatten är unken och instängd")](/wp-content/uploads/2013/09/luften-i-debatten-c3a4r-unken-och-instc3a4ngd.jpg)
 
 Bilden ovan är ett automatiskt genererat collage av liggande
 bylinebilder från [www.dn.se](http://www.dn.se).  Inget manuellt urval

@@ -5,8 +5,8 @@ Category: radio
 Slug: mehdi-jonsson
 Status: published
 
-[audio:http://files.polite.se/audio/mehdi\_jonsson.mp3]  
-[Ladda ner ljudfilen.](http://files.polite.se/audio/mehdi_jonsson.mp3)
+<audio controls preload="none" src="/audio/mehdi_jonsson.mp3"></audio>  
+[Ladda ner ljudfilen.](/audio/mehdi_jonsson.mp3)
 
 När Mehdi Ghezali kom hem till Sverige i juli landade han mitt i
 nyhetstorkan. Han satt där i pressuppbådet och såg ut som vilken

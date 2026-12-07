@@ -9,7 +9,7 @@ Här är min anmälan av Björn Ranelids \*[Öppet brev till George W
 Bush](http://www.adlibris.se/product.aspx?isbn=9100113050)\* från dagens
 Kulturnytt.
 
-[audio:http://oivviosarkiv.files.wordpress.com/2007/09/arner\_ranelid.mp3]<!--more-->
+<audio controls preload="none" src="/wp-content/uploads/2007/09/arner_ranelid.mp3"></audio><!--more-->
 
 \*\*Manuset\*\*
 
@@ -65,9 +65,9 @@ blir det bara soppa av alltihop.
 
 Som en bonus till er som gillar att gå till källorna lägger jag ut [alla
 artiklar jag kunnat hitta i
-arkiven](http://oivviosarkiv.polite.se/wp-content/uploads/2007/09/arnerdebatten.html "arnerdebatten.html")
+arkiven](/wp-content/uploads/2007/09/arnerdebatten.html "arnerdebatten.html")
 i den debatt som Sivar Arnér [startade
-i](http://oivviosarkiv.polite.se/wp-content/mikrofilm/Arner651104.jpg)
+i](/wp-content/mikrofilm/Arner651104.jpg)
 [november
-1965](http://oivviosarkiv.polite.se/wp-content/mikrofilm/Arner651104_2.jpg).
+1965](/wp-content/mikrofilm/Arner651104_2.jpg).
 Courtesy of KB:s mikrofilmsarkiv.

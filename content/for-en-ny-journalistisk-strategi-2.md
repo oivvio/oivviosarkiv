@@ -6,7 +6,7 @@ Tags: play, replay
 Slug: for-en-ny-journalistisk-strategi-2
 Status: published
 
-[youtube http://www.youtube.com/watch?v=LSBLcKa85rk?rel=0&w=500&h=369]
+*(Videon finns inte längre kvar på YouTube.)*
 
 *Vit oskuld och svart hot, omöjligheten av en rasernas samexistens (läs
 "mångkulturalismens misslyckande"). Om du tror att det är nya och

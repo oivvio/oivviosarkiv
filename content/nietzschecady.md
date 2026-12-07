@@ -5,8 +5,8 @@ Category: radio
 Slug: nietzschecady
 Status: published
 
-[audio:http://files.polite.se/audio/nietzsche\_cady.mp3]  
-[Ladda ner ljudfilen.](http://files.polite.se/audio/nietzsche_cady.mp3)
+<audio controls preload="none" src="/audio/nietzsche_cady.mp3"></audio>  
+[Ladda ner ljudfilen.](/audio/nietzsche_cady.mp3)
 
 Alla vet att riktigt onda män läser bibeln. Seriemördaren i rysaren
 Seven gör det. Hannibal Lecter gör det och lättar upp med lite Dante

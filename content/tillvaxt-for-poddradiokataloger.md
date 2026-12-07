@@ -17,4 +17,4 @@ att intresset för poddradio peakade i början av 2006 och sedan dess bara
 har dalat.
 
 [![Trafik till poddkataloger enligt
-Alexa.](http://oivviosarkiv.files.wordpress.com/2007/08/podcasttraffic.png)](http://oivviosarkiv.files.wordpress.com/2007/08/podcasttraffic.png "Trafik till poddkataloger enligt Alexa.")
+Alexa.](/wp-content/uploads/2007/08/podcasttraffic.png)](/wp-content/uploads/2007/08/podcasttraffic.png "Trafik till poddkataloger enligt Alexa.")

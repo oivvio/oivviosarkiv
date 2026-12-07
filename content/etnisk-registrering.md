@@ -5,9 +5,9 @@ Category: radio
 Slug: etnisk-registrering
 Status: published
 
-[audio:http://files.polite.se/audio/etnisk\_registrering.mp3]  
+<audio controls preload="none" src="/audio/etnisk_registrering.mp3"></audio>  
 [Ladda ner
-ljudfilen.](http://files.polite.se/audio/etnisk_registrering.mp3)
+ljudfilen.](/audio/etnisk_registrering.mp3)
 
 Jag träffade en gång någon som hade träffat någon som just efter
 Berlinmurens fall arbetat med att lära byråkrater från det forna

@@ -5,8 +5,8 @@ Category: radio
 Slug: harlem-harlem
 Status: published
 
-[audio:http://files.polite.se/audio/harlemharlem.mp3]  
-[Ladda ner ljudfilen.](http://files.polite.se/audio/harlemharlem.mp3)
+<audio controls preload="none" src="/audio/harlemharlem.mp3"></audio>  
+[Ladda ner ljudfilen.](/audio/harlemharlem.mp3)
 
 När svenska tidningar skrev om USA under sjuttiotalets första år
 handlade det ofta om Latinamerika och ännu oftare om Vietnam. Men

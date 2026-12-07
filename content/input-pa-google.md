@@ -11,7 +11,7 @@ Här är det färdiga programmet. Jag intog rollen som Google-försvarare,
 mest för att det inte skulle bli för statiskt. Tack till Maria, Gunilla,
 Tobias och alla på exakt-listan som bidrog med input.
 
-[audio:http://www.sr.se/laddahem/podradio/SR\_p1\_nyavagen\_090825040100.mp3]
+<audio controls preload="none" src="https://www.sverigesradio.se/laddahem/podradio/SR_p1_nyavagen_090825040100.mp3"></audio>
 
 Jag skall vara med i Nya Vågen om ett par timmar och prata om Google med
 Andreas Ekström och Ana Valdés. Här är mina medhavda käpphästar. Någon

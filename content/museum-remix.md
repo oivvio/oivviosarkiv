@@ -6,7 +6,7 @@ Slug: museum-remix
 Status: published
 
 [![Guarded
-view](http://oivviosarkiv.files.wordpress.com/2008/03/wilson_guarded_view.jpg)](http://oivviosarkiv.files.wordpress.com/2008/03/wilson_guarded_view.jpg "Guarded view")
+view](/wp-content/uploads/2008/03/wilson_guarded_view.jpg)](/wp-content/uploads/2008/03/wilson_guarded_view.jpg "Guarded view")
 
 *Idag skrev [Rasmus på
 Copyriot](http://copyriot.se/2008/03/27/fem-kopimistiska-hitlatar-och-tre-fragor-om-remixkultur)något

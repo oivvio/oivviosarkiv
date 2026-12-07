@@ -41,7 +41,7 @@ tyckte att B och C är mest lika.
 
 
 Undersökningsresultaten som
-[CSV-fil](http://oivviosarkiv.files.wordpress.com/2013/04/hitresultsfor2koxbat2d5nq7q3krgrjp5tym7o260.zip)för
+[CSV-fil](/wp-content/uploads/2013/04/hitresultsfor2koxbat2d5nq7q3krgrjp5tym7o260.zip)för
 import till kalkylprogram.
 
 

@@ -12,7 +12,7 @@ kommenterade konservative ankaret Lou Dobbs något Condi Rice sagt om
 USAs rasistiska historia och var på vippen att kalla henne en "cotton
 picker".
 
-[youtube http://www.youtube.com/watch?v=0Y0W19-N3Ik&hl=en]
+<iframe width="100%" height="360" src="https://www.youtube-nocookie.com/embed/0Y0W19-N3Ik" frameborder="0" allowfullscreen></iframe>
 
 On a related note, berättade [förra veckans
 Kaliber](http://www.sr.se/cgi-bin/P1/program/artikel.asp?ProgramID=1316&Artikel=1945176)

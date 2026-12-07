@@ -1,0 +1,567 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01//EN" "http://www.w3.org/TR/html4/strict.dtd">
+<html lang="en">
+<head>
+<title>JabRef References output</title>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+
+<script type="text/javascript">
+<!--
+// QuickSearch script for tables
+//
+// Copyright (c) 2006, Mark Schenk
+//
+// Permission to use, copy, modify, and distribute this software for any
+// purpose with or without fee is hereby granted, provided that the above
+// copyright notice and this permission notice appear in all copies.
+//
+
+// Some features:
+// + combination of CSS/JavaScript degrades nicely
+// + easy to set number of columns to search
+// + allows RegExp searches
+//   e.g. to search for entries between 1980 and 1989, type:  198[0-9]
+//   e.g. for any entry ending with 'symmetry', type:  symmetry$
+//   e.g. for all reftypes that are books: ^book$, or ^article$
+// + easy toggling of Abstract/Review/BibTeX
+
+if (window.opera) { 
+	document.addEventListener("load",initSearch,false) } 
+else if (window.addEventListener) {
+	window.addEventListener("load",initSearch,false) }
+else if (window.attachEvent) {
+	window.attachEvent("onload", initSearch); }
+
+function initSearch() {
+	// basic object detection
+	if(!document.getElementById || !document.getElementsByTagName) { return; }
+
+	// check if QuickSearch table AND search area is present 
+	if (!document.getElementById('qstable')||!document.getElementById('qs')) { return; }
+
+	// give id of the table that has QuickSearch
+	// is global variable on purpose
+	searchTable = document.getElementById('qstable');
+	
+	setStatistics(-1)
+
+	document.getElementById('qs').style.display = 'block';
+	document.getElementById('qsfield').onkeyup = testEvent;
+}
+
+function quickSearch(tInput){
+	searchText = new RegExp(tInput.value,"i");
+	var allRows = searchTable.getElementsByTagName('tbody')[0].getElementsByTagName('tr');
+	var inRows = new Array();
+
+	for (var i=0, k=0; i<allRows.length;i++) {
+		if (allRows[i].className.indexOf('entry') != -1) {
+	       	inRows[k++] = allRows[i];
+		} else if (allRows[i].className.indexOf('noshow') == -1) {
+		allRows[i].className = allRows[i].className + ' noshow';
+		}
+	}
+
+	// find/set number of searchable columns
+	// by default script searches all columns
+	var cols = searchTable.getElementsByTagName('thead')[0].getElementsByTagName('th').length;
+	// to set a fixed number of columns, uncomment next line
+	// var cols = 4  // search the left 'cols' columns
+
+	// count number of hits
+	var hits = 0;
+
+	// start looping through all rows
+	for (var i = 0; cRow = inRows[i]; i++){
+	
+	inCells = cRow.getElementsByTagName('td');
+	var gevonden = false; 
+  
+	for (var j=0; j<cols; j++) { // only first 'cols' columns
+		cCell = inCells[j];
+		var t = cCell.innerText?cCell.innerText:getTextContent(cCell);
+		if ((tInput.value.length == 0) || (t.search(searchText) != -1)){ gevonden=true; } 
+	}
+
+	gevonden == true?cRow.className = 'entry show':cRow.className = 'entry noshow';
+	gevonden == true?hits++:hits=hits;
+	}
+
+	// update statistics
+	setStatistics(hits)
+}
+
+function toggleInfo(articleid,info) {
+
+	var entry = document.getElementById(articleid);
+	var abs = document.getElementById('abs_'+articleid);
+	var rev = document.getElementById('rev_'+articleid);
+	var bib = document.getElementById('bib_'+articleid);
+	
+	if (abs && info == 'abstract') {
+		if(abs.className.indexOf('abstract') != -1) {
+		abs.className.indexOf('noshow') == -1?abs.className = 'abstract noshow':abs.className = 'abstract';
+		}
+	} else if (rev && info == 'review') {
+		if(rev.className.indexOf('review') != -1) {
+		rev.className.indexOf('noshow') == -1?rev.className = 'review noshow':rev.className = 'review';
+		}
+	} else if (bib && info == 'bibtex') {
+		if(bib.className.indexOf('bibtex') != -1) {
+		bib.className.indexOf('noshow') == -1?bib.className = 'bibtex noshow':bib.className = 'bibtex';
+		}		
+	} else { 
+		return;
+	}
+
+	// check if one or the other is available
+	var revshow = false;
+	var absshow = false;
+	var bibshow = false;
+	(abs && abs.className.indexOf('noshow') == -1)? absshow = true: absshow = false;
+	(rev && rev.className.indexOf('noshow') == -1)? revshow = true: revshow = false;	
+	(bib && bib.className == 'bibtex')? bibshow = true: bibshow = false;
+	
+	// highlight original entry
+	if(entry) {
+		if (revshow || absshow || bibshow) {
+		entry.className = 'entry highlight show';
+		} else {
+		entry.className = 'entry show';
+		}		
+	}
+	
+	// When there's a combination of abstract/review/bibtex showing, need to add class for correct styling
+	if(absshow) {
+		(revshow||bibshow)?abs.className = 'abstract nextshow':abs.className = 'abstract';
+	} 
+	if (revshow) {
+		bibshow?rev.className = 'review nextshow': rev.className = 'review';
+	}
+	
+}
+
+function setStatistics (hits) {
+	var allRows = searchTable.getElementsByTagName('tbody')[0].getElementsByTagName('tr');
+	var entries = 0
+	for (var i=0; i<allRows.length;i++) {
+		if (allRows[i].className.indexOf('entry') != -1) {
+	       	entries++;
+		}
+	}
+	
+	if(hits < 0) { hits=entries; }
+
+	var stats = document.getElementById('stat');
+	if(stats) { stats.firstChild.data = hits + '/' + entries}
+}
+
+function getTextContent(node) {
+	// Function written by Arve Bersvendsen
+	// http://www.virtuelvis.com
+	
+	if (node.nodeType == 3) {
+	return node.nodeValue;
+	} // text node
+	if (node.nodeType == 1) { // element node
+	var text = [];
+	for (var chld = node.firstChild;chld;chld=chld.nextSibling) {
+		text.push(getTextContent(chld));
+	}
+	return text.join("");
+	} return ""; // some other node, won't contain text nodes.
+}
+
+function testEvent(e){
+	if (!e) var e = window.event;
+	quickSearch(this);
+}
+
+function clearQS() {
+	qsfield = document.getElementById('qsfield'); 
+	qsfield.value = '';
+	quickSearch(qsfield);
+}
+
+function redoQS(){
+	qsfield = document.getElementById('qsfield'); 
+	quickSearch(qsfield);
+}
+-->
+</script>
+<style type="text/css">
+body { background-color: white; font-family: "Trebuchet MS", Arial, sans-serif; font-size: 12px; line-height: 1.2; padding: 1em; }
+
+#qs { width: auto; border-style: solid; border-color: gray; border-width: 1px 1px 0px 1px; padding: 0.5em 0.5em; display:none;  }
+#qs form { padding: 0px; margin: 0px; }
+#qs form p { padding: 0px; margin: 0px; }
+
+table { border: 1px gray solid; width: 100%; empty-cells: show; }
+th, td { border: 1px gray solid; padding: 0.5em; vertical-align: top;  }
+td { text-align: left; vertical-align: top; }
+th { background-color: #EFEFEF; }
+
+td a, td a:hover { color: navy; font-weight: bold; }
+
+tr.noshow { display: none;}
+
+tr.highlight td { background-color: #F1F1F1; border-top: 2px black solid; font-weight: bold; }
+tr.abstract td, tr.review td, tr.bibtex td { background-color: #F1F1F1; border-bottom: 2px black solid; }
+tr.nextshow td { border-bottom: 1px gray solid; }
+
+tr.bibtex pre { width: 100%; overflow: auto;}
+
+p.infolinks { margin: 0.5em 0em 0em 0em; padding: 0px; }
+</style>
+</head>
+<body>
+
+<div id="qs"><form action=""><p>QuickSearch: <input type="text" name="qsfield" id="qsfield" autocomplete="off" title="Allows plain text as wel as RegExp searches" /><input type="button" onclick="clearQS()" value="clear" />&nbsp; Number of matching entries: <span id="stat">0</span>.</p></form></div>
+<table id="qstable" border="1">
+<thead><tr><th width="20%">Author</th><th width="30%">Title</th><th width="5%">Year</th><th width="30%">Journal/Proceedings</th><th width="10%">Reftype</th><th width="5%">DOI/URL</th></tr></thead>
+<tbody><tr id="ledare651121" class="entry">
+	<td>ledare</td>
+	<td>Inlägg i "Varför vi hatar USA". <p class="infolinks">[<a href="javascript:toggleInfo('ledare651121','bibtex')">BibTeX</a>]</p></td>
+	<td>651121</td>
+	<td>GHT &nbsp;</td>
+	<td>article</td>
+	<td> &nbsp;</td>
+</tr>
+<tr id="bib_ledare651121" class="bibtex noshow">
+<td colspan="6">
+<b>BibTeX</b>:
+<pre>
+@article{ledare651121,
+  author = {ledare},
+  title = {Inlägg i "Varför vi hatar USA".},
+  journal = {GHT},
+  year = {651121}
+}
+</pre></td>
+</tr>
+<tr id="Arnér651222" class="entry">
+	<td>Arnér, S.</td>
+	<td>Inlägg i "Till USA:s försvar" <p class="infolinks">[<a href="javascript:toggleInfo('Arnér651222','bibtex')">BibTeX</a>]</p></td>
+	<td>651222</td>
+	<td>ST &nbsp;</td>
+	<td>article</td>
+	<td><a href="/wp-content/mikrofilm/Arner651222.jpg">URL</a> &nbsp;</td>
+</tr>
+<tr id="bib_Arnér651222" class="bibtex noshow">
+<td colspan="6">
+<b>BibTeX</b>:
+<pre>
+@article{Arnér651222,
+  author = {Sivar Arnér},
+  title = {Inlägg i "Till USA:s försvar"},
+  journal = {ST},
+  year = {651222},
+  url = {mikrofilm/Arner651222.jpg}
+}
+</pre></td>
+</tr>
+<tr id="Arnér651104" class="entry">
+	<td>Arnér, S.</td>
+	<td>Varför vi hatar USA. <p class="infolinks">[<a href="javascript:toggleInfo('Arnér651104','bibtex')">BibTeX</a>]</p></td>
+	<td>651104</td>
+	<td>ST &nbsp;</td>
+	<td>article</td>
+	<td><a href="/wp-content/mikrofilm/Arner651104.jpg">URL</a> &nbsp;</td>
+</tr>
+<tr id="bib_Arnér651104" class="bibtex noshow">
+<td colspan="6">
+<b>BibTeX</b>:
+<pre>
+@article{Arnér651104,
+  author = {Sivar Arnér},
+  title = {Varför vi hatar USA.},
+  journal = {ST},
+  year = {651104},
+  url = {mikrofilm/Arner651104.jpg}
+}
+</pre></td>
+</tr>
+<tr id="Boheman651202" class="entry">
+	<td>Boheman, E.</td>
+	<td>Till USA:s försvar <p class="infolinks">[<a href="javascript:toggleInfo('Boheman651202','bibtex')">BibTeX</a>]</p></td>
+	<td>651202</td>
+	<td>ST &nbsp;</td>
+	<td>article</td>
+	<td><a href="/wp-content/mikrofilm/Boheman651202.jpg">URL</a> &nbsp;</td>
+</tr>
+<tr id="bib_Boheman651202" class="bibtex noshow">
+<td colspan="6">
+<b>BibTeX</b>:
+<pre>
+@article{Boheman651202,
+  author = {Erik Boheman},
+  title = {Till USA:s försvar},
+  journal = {ST},
+  year = {651202},
+  note = {[Med anledning av Sivar Arneér: Varför vi hatar USA.]},
+  url = {mikrofilm/Boheman651202.jpg}
+}
+</pre></td>
+</tr>
+<tr id="Braconier651108" class="entry">
+	<td>Braconier, J.</td>
+	<td>Inlägg i "Varför vi hatar USA". <p class="infolinks">[<a href="javascript:toggleInfo('Braconier651108','bibtex')">BibTeX</a>]</p></td>
+	<td>651108</td>
+	<td>SDS &nbsp;</td>
+	<td>article</td>
+	<td><a href="/wp-content/mikrofilm/Braconier651108.jpg">URL</a> &nbsp;</td>
+</tr>
+<tr id="bib_Braconier651108" class="bibtex noshow">
+<td colspan="6">
+<b>BibTeX</b>:
+<pre>
+@article{Braconier651108,
+  author = {Jean Braconier},
+  title = {Inlägg i "Varför vi hatar USA".},
+  journal = {SDS},
+  year = {651108},
+  url = {mikrofilm/Braconier651108.jpg}
+}
+</pre></td>
+</tr>
+<tr id="Brandell651111" class="entry">
+	<td>Brandell, U.</td>
+	<td>Inlägg i "Varför vi hatar USA". <p class="infolinks">[<a href="javascript:toggleInfo('Brandell651111','bibtex')">BibTeX</a>]</p></td>
+	<td>651111</td>
+	<td>DN &nbsp;</td>
+	<td>article</td>
+	<td><a href="/wp-content/mikrofilm/Brandell651111.jpg">URL</a> &nbsp;</td>
+</tr>
+<tr id="bib_Brandell651111" class="bibtex noshow">
+<td colspan="6">
+<b>BibTeX</b>:
+<pre>
+@article{Brandell651111,
+  author = {Ulf Brandell},
+  title = {Inlägg i "Varför vi hatar USA".},
+  journal = {DN},
+  year = {651111},
+  url = {mikrofilm/Brandell651111.jpg}
+}
+</pre></td>
+</tr>
+<tr id="Eriksson651117" class="entry">
+	<td>Eriksson, G. O.</td>
+	<td>Inlägg i "Varför vi hatar USA". <p class="infolinks">[<a href="javascript:toggleInfo('Eriksson651117','bibtex')">BibTeX</a>]</p></td>
+	<td>651117</td>
+	<td>ST &nbsp;</td>
+	<td>article</td>
+	<td><a href="/wp-content/mikrofilm/Eriksson651117.jpg">URL</a> &nbsp;</td>
+</tr>
+<tr id="bib_Eriksson651117" class="bibtex noshow">
+<td colspan="6">
+<b>BibTeX</b>:
+<pre>
+@article{Eriksson651117,
+  author = {Göran O Eriksson},
+  title = {Inlägg i "Varför vi hatar USA".},
+  journal = {ST},
+  year = {651117},
+  url = {mikrofilm/Eriksson651117.jpg}
+}
+</pre></td>
+</tr>
+<tr id="Forsell651127" class="entry">
+	<td>Forsell, L.</td>
+	<td>Inlägg i "Varför vi hatar USA". <p class="infolinks">[<a href="javascript:toggleInfo('Forsell651127','bibtex')">BibTeX</a>]</p></td>
+	<td>651127</td>
+	<td>ST &nbsp;</td>
+	<td>article</td>
+	<td><a href="/wp-content/mikrofilm/Forsell651127.jpg">URL</a> &nbsp;</td>
+</tr>
+<tr id="bib_Forsell651127" class="bibtex noshow">
+<td colspan="6">
+<b>BibTeX</b>:
+<pre>
+@article{Forsell651127,
+  author = {Lars Forsell},
+  title = {Inlägg i "Varför vi hatar USA".},
+  journal = {ST},
+  year = {651127},
+  url = {mikrofilm/Forsell651127.jpg}
+}
+</pre></td>
+</tr>
+<tr id="Fredriksson651120" class="entry">
+	<td>Fredriksson, G.</td>
+	<td>Inlägg i "Varför vi hatar USA". <p class="infolinks">[<a href="javascript:toggleInfo('Fredriksson651120','bibtex')">BibTeX</a>]</p></td>
+	<td>651120</td>
+	<td>ST &nbsp;</td>
+	<td>article</td>
+	<td> &nbsp;</td>
+</tr>
+<tr id="bib_Fredriksson651120" class="bibtex noshow">
+<td colspan="6">
+<b>BibTeX</b>:
+<pre>
+@article{Fredriksson651120,
+  author = {Gunnar Fredriksson},
+  title = {Inlägg i "Varför vi hatar USA".},
+  journal = {ST},
+  year = {651120}
+}
+</pre></td>
+</tr>
+<tr id="Fredriksson651110" class="entry">
+	<td>Fredriksson, G.</td>
+	<td>Inlägg i "Varför vi hatar USA". <p class="infolinks">[<a href="javascript:toggleInfo('Fredriksson651110','bibtex')">BibTeX</a>]</p></td>
+	<td>651110</td>
+	<td>ST &nbsp;</td>
+	<td>article</td>
+	<td><a href="/wp-content/mikrofilm/Fredrikson651110.jpg">URL</a> &nbsp;</td>
+</tr>
+<tr id="bib_Fredriksson651110" class="bibtex noshow">
+<td colspan="6">
+<b>BibTeX</b>:
+<pre>
+@article{Fredriksson651110,
+  author = {Gunnar Fredriksson},
+  title = {Inlägg i "Varför vi hatar USA".},
+  journal = {ST},
+  year = {651110},
+  url = {mikrofilm/Fredrikson651110.jpg}
+}
+</pre></td>
+</tr>
+<tr id="Hjertstrand651126" class="entry">
+	<td>Hjertstrand, S.</td>
+	<td>Inlägg i "Varför vi hatar USA". <p class="infolinks">[<a href="javascript:toggleInfo('Hjertstrand651126','bibtex')">BibTeX</a>]</p></td>
+	<td>651126</td>
+	<td>NyaWerm &nbsp;</td>
+	<td>article</td>
+	<td><a href="/wp-content/mikrofilm/Hjertstrand651126.jpg">URL</a> &nbsp;</td>
+</tr>
+<tr id="bib_Hjertstrand651126" class="bibtex noshow">
+<td colspan="6">
+<b>BibTeX</b>:
+<pre>
+@article{Hjertstrand651126,
+  author = {Svante Hjertstrand},
+  title = {Inlägg i "Varför vi hatar USA".},
+  journal = {NyaWerm},
+  year = {651126},
+  url = {mikrofilm/Hjertstrand651126.jpg}
+}
+</pre></td>
+</tr>
+<tr id="Ljunglöf651220" class="entry">
+	<td>Ljunglöf, L.</td>
+	<td>Inlägg i "Till USA:s försvar" <p class="infolinks">[<a href="javascript:toggleInfo('Ljunglöf651220','bibtex')">BibTeX</a>]</p></td>
+	<td>651220</td>
+	<td>ST &nbsp;</td>
+	<td>article</td>
+	<td><a href="/wp-content/mikrofilm/Ljunglof651220.jpg">URL</a> &nbsp;</td>
+</tr>
+<tr id="bib_Ljunglöf651220" class="bibtex noshow">
+<td colspan="6">
+<b>BibTeX</b>:
+<pre>
+@article{Ljunglöf651220,
+  author = {Lennart Ljunglöf},
+  title = {Inlägg i "Till USA:s försvar"},
+  journal = {ST},
+  year = {651220},
+  url = {mikrofilm/Ljunglof651220.jpg}
+}
+</pre></td>
+</tr>
+<tr id="Lundkvist651115" class="entry">
+	<td>Lundkvist, A.</td>
+	<td>Inlägg i "Varför vi hatar USA". <p class="infolinks">[<a href="javascript:toggleInfo('Lundkvist651115','bibtex')">BibTeX</a>]</p></td>
+	<td>651115</td>
+	<td>ST &nbsp;</td>
+	<td>article</td>
+	<td><a href="/wp-content/mikrofilm/Lundkvist651115.jpg">URL</a> &nbsp;</td>
+</tr>
+<tr id="bib_Lundkvist651115" class="bibtex noshow">
+<td colspan="6">
+<b>BibTeX</b>:
+<pre>
+@article{Lundkvist651115,
+  author = {Arthur Lundkvist},
+  title = {Inlägg i "Varför vi hatar USA".},
+  journal = {ST},
+  year = {651115},
+  url = {mikrofilm/Lundkvist651115.jpg}
+}
+</pre></td>
+</tr>
+<tr id="Myrdal651206" class="entry">
+	<td>Myrdal, J.</td>
+	<td>Inlägg i "Till USA:s försvar" <p class="infolinks">[<a href="javascript:toggleInfo('Myrdal651206','bibtex')">BibTeX</a>]</p></td>
+	<td>651206</td>
+	<td>ST &nbsp;</td>
+	<td>article</td>
+	<td><a href="/wp-content/mikrofilm/Myrdal651206.jpg">URL</a> &nbsp;</td>
+</tr>
+<tr id="bib_Myrdal651206" class="bibtex noshow">
+<td colspan="6">
+<b>BibTeX</b>:
+<pre>
+@article{Myrdal651206,
+  author = {Jan Myrdal},
+  title = {Inlägg i "Till USA:s försvar"},
+  journal = {ST},
+  year = {651206},
+  url = {mikrofilm/Myrdal651206.jpg}
+}
+</pre></td>
+</tr>
+<tr id="Strand651120" class="entry">
+	<td>Strand, D.</td>
+	<td>Inlägg i "Varför vi hatar USA". <p class="infolinks">[<a href="javascript:toggleInfo('Strand651120','bibtex')">BibTeX</a>]</p></td>
+	<td>651120</td>
+	<td>ST &nbsp;</td>
+	<td>article</td>
+	<td><a href="/wp-content/mikrofilm/Strand651120.jpg">URL</a> &nbsp;</td>
+</tr>
+<tr id="bib_Strand651120" class="bibtex noshow">
+<td colspan="6">
+<b>BibTeX</b>:
+<pre>
+@article{Strand651120,
+  author = {Dieter Strand},
+  title = {Inlägg i "Varför vi hatar USA".},
+  journal = {ST},
+  year = {651120},
+  url = {mikrofilm/Strand651120.jpg}
+}
+</pre></td>
+</tr>
+<tr id="Wiberg651110" class="entry">
+	<td>Wiberg, I. S.</td>
+	<td>Inlägg i "Varför vi hatar USA". <p class="infolinks">[<a href="javascript:toggleInfo('Wiberg651110','bibtex')">BibTeX</a>]</p></td>
+	<td>651110</td>
+	<td>GP &nbsp;</td>
+	<td>article</td>
+	<td><a href="/wp-content/mikrofilm/Wiberg651110.jpg">URL</a> &nbsp;</td>
+</tr>
+<tr id="bib_Wiberg651110" class="bibtex noshow">
+<td colspan="6">
+<b>BibTeX</b>:
+<pre>
+@article{Wiberg651110,
+  author = {Inger Segerstedt Wiberg},
+  title = {Inlägg i "Varför vi hatar USA".},
+  journal = {GP},
+  year = {651110},
+  url = {mikrofilm/Wiberg651110.jpg}
+}
+</pre></td>
+</tr>
+</tbody>
+</table>
+
+<p>
+ <small>Created by <a href="http://jabref.sourceforge.net">JabRef</a> on 21/09/2007.</small>
+</p>
+
+</body>
+</html>
+
+<!-- File generated by JabRef ; Export Filter written by Mark Schenk -->
+

@@ -5,8 +5,8 @@ Category: radio
 Slug: vab
 Status: published
 
-[audio:http://files.polite.se/audio/vab.mp3]  
-[Ladda ner ljudfilen.](http://files.polite.se/audio/vab.mp3)
+<audio controls preload="none" src="/audio/vab.mp3"></audio>  
+[Ladda ner ljudfilen.](/audio/vab.mp3)
 
 Jag var sex år och hade fyrtio graders feber. Solen låg på genom
 balkongfönstret. Ute var det sommar men jag låg nerbäddad i

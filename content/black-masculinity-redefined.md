@@ -5,7 +5,7 @@ Category: General
 Slug: black-masculinity-redefined
 Status: published
 
-[youtube http://www.youtube.com/watch?v=BZPQS9l959U]
+*(Videon finns inte längre kvar på YouTube.)*
 
 Det finns ett datorspel med 50 Cent i huvudrollen. Jag råkade se det i  
 en dataaffär för något halvår sedan och blev så ledsen av det, så

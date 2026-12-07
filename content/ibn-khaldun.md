@@ -5,8 +5,8 @@ Category: radio
 Slug: ibn-khaldun
 Status: published
 
-[audio:http://files.polite.se/audio/ibn\_khaldun.mp3]  
-[Ladda ner ljudfilen.](http://files.polite.se/audio/ibn_khaldun.mp3)
+<audio controls preload="none" src="/audio/ibn_khaldun.mp3"></audio>  
+[Ladda ner ljudfilen.](/audio/ibn_khaldun.mp3)
 
 Första gången jag läste den arabiske 1300-talstänkaren Ibn Khaldun var
 när jag bodde i Kairo för en tio år sedan. Jag var där för att slå dank

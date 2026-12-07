@@ -19,7 +19,7 @@ starten finns inte video från hela första delen av föreläsningen där jag
 pratar om White like me, däremot finns video från hela delen som handlar
 om höstens debatt och det är den jag publicerar här.
 
-[vimeo http://www.vimeo.com/58352755 w=500&h=281]
+<iframe width="100%" height="360" src="https://player.vimeo.com/video/58352755" frameborder="0" allowfullscreen></iframe>
 
  
 
@@ -27,4 +27,4 @@ om höstens debatt och det är den jag publicerar här.
 
 Ljudupptagning av det efterföljande publiksamtalet.
 
-[vimeo http://www.vimeo.com/58355372 w=500&h=281]
+<iframe width="100%" height="360" src="https://player.vimeo.com/video/58355372" frameborder="0" allowfullscreen></iframe>

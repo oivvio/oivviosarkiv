@@ -5,7 +5,7 @@ Category: General
 Slug: white-like-me-boken
 Status: published
 
-![White like me.](http://files.polite.se/misc/WLM-flyer.jpg)
+![White like me.](/images/WLM-flyer.jpg)
 
 För något halvår sedan fick jag ett mail från Anton Gustavsson och Fanny
 Lindgren (of [Ondskan](http://www.ondskan.se)fame). De berättade att de

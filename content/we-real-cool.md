@@ -5,9 +5,9 @@ Category: radio
 Slug: we-real-cool
 Status: published
 
-[audio:http://files.polite.se/audio/obs\_we\_real\_cool.mp3]  
+<audio controls preload="none" src="/audio/obs_we_real_cool.mp3"></audio>  
 [Ladda ner
-ljudfilen.](http://files.polite.se/audio/obs_we_real_cool.mp3)
+ljudfilen.](/audio/obs_we_real_cool.mp3)
 
 "I always wanted to be a black New Yorker. You know, the sharpest one on
 the street." Så sa Rolling-stonestrummisen Charlie Watts en gång i en
