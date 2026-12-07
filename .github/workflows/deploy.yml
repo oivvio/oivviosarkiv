@@ -2,7 +2,7 @@ name: Deploy Pelican site to Pages
 
 on:
   push:
-    branches: ["main"]
+    branches: ["master"]
   workflow_dispatch:  # Enables "Run workflow" button on GitHub Actions page
 
 permissions:
