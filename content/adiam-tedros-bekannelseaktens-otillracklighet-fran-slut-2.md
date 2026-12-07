@@ -10,7 +10,7 @@ på Twitter idag skulle jag vilja uppmana folk att läsa Adiam Tedros text
 i Tidskriften Slut \#2. Texten finns tyvärr inte tillgänglig online  så
 jag lägger upp en scannad version här som jpg och pdf.
 
-[![](/wp-content/uploads/2012/10/adiam_tedros.jpg "Texten som jpg")](/wp-content/uploads/2012/10/adiam_tedros.jpg)
+[![Adiam Tedros text "Bekännelseaktens otillräcklighet" ur Slut #2, inscannad](/wp-content/uploads/2012/10/adiam_tedros.jpg "Texten som jpg")](/wp-content/uploads/2012/10/adiam_tedros.jpg)
 
 [Texten som
 PDF](/wp-content/uploads/2012/10/adiam_tedros.pdf)

@@ -5,7 +5,7 @@ Category: General
 Slug: bamse-och-invandrarverket
 Status: published
 
-[![](http://oivviosarkiv.polite.se/wp-content/uploads/2011/05/bamse-300x215.png "bamse")](http://oivviosarkiv.files.wordpress.com/2011/05/bamse.png)
+[![Omslaget till Bamse-episoden från 1980](/wp-content/uploads/2011/05/bamse-300x215.png "bamse")](/wp-content/uploads/2011/05/bamse.png)
 
  
 

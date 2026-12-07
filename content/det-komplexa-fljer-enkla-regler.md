@@ -5,7 +5,7 @@ Category: General
 Slug: det-komplexa-fljer-enkla-regler
 Status: published
 
-![](/oaimages/wolfram.jpg)
+![Stephen Wolfram](/oaimages/wolfram.jpg)
 
 Engelsmannen Stephen Wolfram, som skapade programvaran Mathematica,
 hävdar att vi måste upparbeta en ny vetenskaplig intuition. Enligt denna

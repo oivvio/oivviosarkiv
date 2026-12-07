@@ -71,8 +71,8 @@ SITE_DESCRIPTION = (u'Oivvio Polite – texter, radioinslag och intervjuer från
                     u'White like me.')
 PERSON_DESCRIPTION = u'Svensk skribent och programmerare, född 1972 i Stockholm.'
 DEFAULT_OG_IMAGE = '/images/09-1_oivvio.jpg'
-# Profiles that are about the same person. Shown in the footer (rel="me") and
-# listed as schema.org sameAs.
+# Profiles that are about the same person. Emitted as invisible
+# <link rel="me"> tags in <head> and listed as schema.org sameAs.
 SOCIAL_PROFILES = [
     ('Mastodon', 'https://mastodon.social/@oivvio'),
     ('GitHub', 'https://github.com/oivvio'),
